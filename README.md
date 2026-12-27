@@ -27,6 +27,14 @@ Atril is an **instructions-only** Agent Skill that turns **your own data** and a
 | `revision.md` | Review sheet with a **Decision** column for a person to fill in |
 | `cifras.csv` | Where every figure comes from: source or formula |
 
+## What it looks like
+
+<table>
+<tr><td width="33%"><img src="docs/gallery/01-portada.png" alt="Cover"></td><td width="33%"><img src="docs/gallery/02-resumen.png" alt="Summary"></td><td width="33%"><img src="docs/gallery/05-cascada.png" alt="Waterfall"></td></tr>
+</table>
+
+[See the gallery](docs/GALLERY.md) · [Sample PDF](docs/downloads/benchmark.pdf) (fictitious data, in Spanish)
+
 ## Report structure
 
 1. Cover: logo (if you provide one), period and title.

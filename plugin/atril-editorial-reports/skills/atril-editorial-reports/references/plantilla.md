@@ -52,7 +52,8 @@ body{font-family:var(--sans);color:var(--text);font-size:9.5pt;line-height:1.45;
 
 .panel{background:var(--navy);color:#dde0f6;border-radius:2mm;padding:5.5mm;display:flex;flex-direction:column;gap:3.5mm}
 .panel h3{font-size:10.5pt;color:var(--teal-light)}
-.panel hr{border:0;border-top:1px solid var(--navy-line)}
+.panel.fill{justify-content:space-around;font-size:10pt}
+.panel hr{width:100%;border:0;border-top:1px solid var(--navy-line)}
 .panel b{color:#fff}
 .dark .panel{background:var(--navy-card)}
 .so-what{border-left:1.2mm solid var(--violet);background:var(--violet-soft);border-radius:1mm;padding:3mm 4mm;color:var(--ink)}
@@ -81,7 +82,7 @@ table.data.roomy{font-size:9.5pt}table.data.roomy td{padding:3.2mm 2mm}
 .up{color:var(--green);font-weight:700}.down{color:var(--red);font-weight:700}
 
 .cards{display:flex;gap:4mm;align-items:stretch;flex:none}
-.cards>.card{flex:1;gap:3mm;font-size:10.5pt}
+.cards>.card{flex:1 1 0;min-width:0;gap:3mm;font-size:10.5pt}
 .num{width:8.5mm;height:8.5mm;border-radius:1.8mm;background:var(--violet);color:#fff;font-family:var(--mono);font-weight:700;font-size:10pt;display:flex;align-items:center;justify-content:center;flex:none}
 .basis{margin-top:auto;border-top:1px solid var(--line);padding-top:2.5mm;font-size:8pt;color:var(--muted)}
 .dark .basis{border-color:var(--navy-line);color:#aab0e0}
@@ -112,6 +113,21 @@ table.data.roomy{font-size:9.5pt}table.data.roomy td{padding:3.2mm 2mm}
 .art{position:absolute;right:0;top:0;bottom:0;width:115mm}
 .art svg,.art img{width:100%;height:100%;object-fit:cover;display:block}
 .band{height:38mm;flex:none}
+```
+
+## Composición de portada
+
+Cuando no hay fotografía, pon dentro de `.art` una composición como esta, variando formas según el tema (anillos para mercado, trayectorias para evolución, capas para balance, cumbres para competencia):
+
+```svg
+<svg viewBox="0 0 435 793" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <rect width="435" height="793" fill="#252c6b"/>
+  <circle cx="300" cy="330" r="250" fill="none" stroke="#3a4288"/>
+  <circle cx="300" cy="330" r="170" fill="none" stroke="#3a4288"/>
+  <circle cx="300" cy="330" r="62" fill="#6a4fd6"/>
+  <path d="M0 640 C130 640 200 560 300 500 S400 450 435 440" fill="none" stroke="#3fd0e0" stroke-width="3"/>
+  <path d="M0 700 C150 690 260 640 435 560" fill="none" stroke="#17a9bd" stroke-width="1.5"/>
+</svg>
 ```
 
 ## Estructuras de página
@@ -188,6 +204,16 @@ Los textos entre corchetes se reemplazan. Cada página de contenido termina con 
       <h3>Qué implica</h3><p>[decisión o vigilancia] ◇</p><hr>
       <p>[qué no consta y cómo comprobarlo]</p>
     </div></div>
+  </div>
+  <div class="foot"><span>[organización]</span><span>[NN]</span></div>
+</section>
+
+<!-- grafico y tabla: en cada columna, un gráfico arriba y sus cifras debajo -->
+<section class="page paper">
+  <p class="eyebrow">[tema]</p><h2 class="title">[titular]</h2><p class="sub">[pregunta]</p>
+  <div class="body">
+    <div class="col w1"><div class="card fill">[gráfico n]</div><div class="card"><table class="data">[cifras del gráfico]</table></div></div>
+    <div class="col w1"><div class="card fill">[gráfico n+1]</div><div class="so-what">[qué implica] ◇</div></div>
   </div>
   <div class="foot"><span>[organización]</span><span>[NN]</span></div>
 </section>

@@ -1,0 +1,27 @@
+:root{--navy:#1b2158;--violet:#6a4fd6;--teal:#3fd0e0;--paper:#f4f5fb;--text:#343a5e;--line:#e2e4f0}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 "Segoe UI",Lato,"Noto Sans",Arial,sans-serif;background:var(--paper);color:var(--text)}
+header{background:var(--navy);color:#dde0f6;padding:3rem max(1.2rem,calc((100% - 960px)/2)) 2.6rem}
+h1,h2{font-family:"Source Serif 4","Noto Serif",Cambria,Georgia,serif;line-height:1.2;color:var(--navy)}
+header h1{color:#fff;font-size:clamp(2rem,6vw,3.2rem);margin:.2em 0}
+.eyebrow{font-family:Consolas,"DejaVu Sans Mono",monospace;letter-spacing:.3em;text-transform:uppercase;font-size:.75rem;color:var(--teal);margin:0}
+.lead{font-size:1.15rem;max-width:40rem}
+.lang{float:right;color:var(--teal)}
+.author{font-size:.9rem}.author a{color:#fff;font-weight:700}
+.actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.actions a{padding:.6rem 1.1rem;border-radius:6px;border:1px solid #5c64a8;color:#fff;text-decoration:none}
+.actions a.primary{background:var(--violet);border-color:var(--violet);font-weight:700}
+.actions.light a{color:var(--navy);border-color:var(--violet);background:#fff}
+main{max-width:960px;margin:0 auto;padding:1.5rem 1.2rem}
+a{color:var(--violet)}
+h2{margin-top:2.4rem;border-bottom:2px solid var(--line);padding-bottom:.3rem}
+.note{background:#eeebfb;border-left:5px solid var(--violet);padding:.8rem 1.1rem;border-radius:4px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:#fff}
+th,td{border:1px solid var(--line);padding:.5rem .7rem;text-align:left;vertical-align:top}
+pre{background:var(--navy);color:#dde0f6;padding:1rem;border-radius:6px;overflow-x:auto}
+code{font-family:Consolas,"DejaVu Sans Mono",monospace;font-size:.92em}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:.8rem}
+.gallery img{width:100%;border:1px solid var(--line);border-radius:6px;background:#fff}
+.caption{grid-column:1/-1;font-size:.85rem;margin:0;color:#666b90}
+footer{text-align:center;padding:2rem;color:#666b90;font-size:.85rem}

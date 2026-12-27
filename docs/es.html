@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Atril Editorial Reports</title>
+<meta name="description" content="Informes corporativos editoriales a partir de sus datos. Solo instrucciones: nada que instalar en su equipo.">
+<meta property="og:image" content="https://riuryk90.github.io/atril-editorial-reports/brand/social-preview.png">
+<link rel="icon" href="brand/favicon-32.png">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header>
+  <a class="lang" href="index.html">English</a>
+  <p class="eyebrow">Atril · Community 1.0.0</p>
+  <h1>Atril Editorial Reports</h1>
+  <p class="lead">Informes corporativos editoriales a partir de sus datos. Solo instrucciones: nada que instalar en su equipo.</p>
+  <p class="actions"><a class="primary" href="wizard/index.html">Abrir el asistente de prompts</a><a href="https://github.com/Riuryk90/atril-editorial-reports">Código en GitHub</a></p>
+  <p class="author">Diseñado y desarrollado por <a href="https://github.com/Riuryk90">Wincenth Matthews Muñoz</a></p>
+</header>
+<main>
+<section class="gallery"><img src="gallery/01-portada.png" alt="Páginas de un informe de prueba (datos ficticios)" loading="lazy"><img src="gallery/02-resumen.png" alt="Páginas de un informe de prueba (datos ficticios)" loading="lazy"><img src="gallery/03-indice.png" alt="Páginas de un informe de prueba (datos ficticios)" loading="lazy"><img src="gallery/04-posicion.png" alt="Páginas de un informe de prueba (datos ficticios)" loading="lazy"><img src="gallery/05-cascada.png" alt="Páginas de un informe de prueba (datos ficticios)" loading="lazy"><img src="gallery/06-clientes.png" alt="Páginas de un informe de prueba (datos ficticios)" loading="lazy"><img src="gallery/07-experiencia.png" alt="Páginas de un informe de prueba (datos ficticios)" loading="lazy"><img src="gallery/08-valor.png" alt="Páginas de un informe de prueba (datos ficticios)" loading="lazy"><p class="caption">Páginas de un informe de prueba (datos ficticios)</p></section>
+<h2>Informes de ejemplo</h2><p class="actions light"><a href="downloads/benchmark.pdf">benchmark.pdf</a></p>
+<aside class="note"><strong>Community 1.0.0.</strong> Los informes los calcula y redacta un modelo de lenguaje. La Skill le pide trazar y volver a comprobar cada cifra, pero <strong>no garantiza que el informe sea correcto</strong>: revíselo antes de usarlo. No es asesoría financiera, legal ni de inversión, y no audita ni certifica.</aside>
+<p>Atril es una Skill <strong>hecha solo de instrucciones</strong> que convierte <strong>sus propios datos</strong> y un pedido en lenguaje natural en un informe corporativo editorial: A4 horizontal (o carta), con portada, resumen ejecutivo, índice de respuestas, una pregunta y una conclusión por página, gráficos que se explican solos, prioridades, método y contraportada. No instala programas ni se conecta a servicios.</p>
+<h2 id="que-recibe">Qué recibe</h2>
+<div class="scroll"><table><thead><tr><th>Archivo</th><th>Para qué</th></tr></thead><tbody><tr><td><code>informe.html</code></td><td>El informe, autónomo (sin recursos externos)</td></tr><tr><td><code>informe.pdf</code></td><td>Cuando su asistente puede abrir un navegador; si no, se imprime desde el HTML</td></tr><tr><td><code>revision.md</code></td><td>Hoja de revisión con una columna <strong>Decisión</strong> que completa una persona</td></tr><tr><td><code>cifras.csv</code></td><td>De dónde sale cada cifra: origen o fórmula</td></tr></tbody></table></div>
+<h2 id="asi-se-ve">Así se ve</h2>
+<p><a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/GALLERY.es.md">Ver la galería</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/downloads/benchmark.pdf">PDF de ejemplo</a> (datos ficticios)</p>
+<h2 id="estructura-del-informe">Estructura del informe</h2>
+<ol><li>Portada: logotipo (si lo entrega), período y título.</li><li>Resumen ejecutivo.</li><li>Índice de respuestas: cada pregunta con su conclusión breve y su página.</li><li>Una pregunta por página: titular que concluye, evidencia (gráfico o tabla), lectura e implicación.</li><li>Prioridades.</li><li>Método y límites, con la declaración de uso de IA.</li><li>Contraportada.</li></ol>
+<h2 id="instalacio-n-ra-pida">Instalación rápida</h2>
+<p><strong>Claude (claude.ai o escritorio):</strong> active la ejecución de código; en <strong>Personalizar &gt; Plugins &gt; Add marketplace</strong> pegue <code>https://github.com/Riuryk90/atril-editorial-reports</code> e instale <strong>Atril Editorial Reports</strong>.</p>
+<p><strong>Claude Code:</strong></p>
+<pre><code>claude plugin marketplace add Riuryk90/atril-editorial-reports
+claude plugin install atril-editorial-reports@riuryk90-atril</code></pre>
+<p><strong>Codex / ChatGPT y otras opciones:</strong> vea la <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/INSTALL.es.md">guía de instalación</a>.</p>
+<h2 id="inicio-ra-pido">Inicio rápido</h2>
+<p>Adjunte sus datos y escriba, por ejemplo:</p>
+<pre><code>Usa Atril. Con estos dos períodos, prepara un benchmark comercial de mi banco frente a sus
+competidores para la gerencia: A4 horizontal, diez páginas de contenido, con gráficos.</code></pre>
+<p>Para armar el pedido sin escribirlo, use el <a href="wizard/index.html">asistente de prompts</a>: funciona en su navegador y no envía nada.</p>
+<h2 id="para-que-sirve">Para qué sirve</h2>
+<p>Benchmark competitivo, comparación entre períodos, estados financieros, evolución de indicadores, informes de gestión, operación, sostenibilidad o de un consejo. <strong>No</strong> sirve para redactar sin datos, ni para aprobar, auditar o certificar.</p>
+<p>Hay datos de ejemplo ficticios en <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/plugin/atril-editorial-reports/skills/atril-editorial-reports/ejemplos"><code>ejemplos/</code></a>.</p>
+<h2 id="privacidad-y-li-mites">Privacidad y límites</h2>
+<p>Sus archivos los procesa el asistente de IA que usted usa, según sus condiciones. La Skill no envía nada por su cuenta. Vea <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/PRIVACY.md">privacidad</a> y <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/LIMITATIONS.md">limitaciones conocidas</a>.</p>
+<h2 id="problemas-frecuentes">Problemas frecuentes</h2>
+<div class="scroll"><table><thead><tr><th>Problema</th><th>Solución</th></tr></thead><tbody><tr><td>No se genera el PDF</td><td>Active la ejecución de código, o abra <code>informe.html</code> en Chrome o Edge e imprima: horizontal, sin márgenes, con gráficos de fondo</td></tr><tr><td>Una página se corta o queda vacía</td><td>«Revisa la página N: ajusta el texto o la composición»</td></tr><tr><td>La Skill no se activa</td><td>Nómbrela: «usa la skill Atril»</td></tr><tr><td>Quiero fotografías</td><td>Adjunte las suyas, con derecho a usarlas; sin fotos se usan composiciones abstractas</td></tr></tbody></table></div>
+<h2 id="documentacio-n">Documentación</h2>
+<p><a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/INSTALL.es.md">Instalación</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/CAPABILITIES.es.md">Capacidades</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/PROMPT-LIBRARY.es.md">Prompts</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/GALLERY.es.md">Galería</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/PUBLISHING.es.md">Publicación</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/COMPATIBILITY.md">Compatibilidad</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/LIMITATIONS.md">Limitaciones</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/CHANGELOG.md">Cambios</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/ROADMAP.md">Plan</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/CONTRIBUTING.md">Contribuir</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/SECURITY.md">Seguridad</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/THIRD_PARTY_NOTICES.md">Terceros</a></p>
+<h2 id="licencia-y-autor">Licencia y autor</h2>
+<p><a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/LICENSE">MIT</a> © 2026 <strong>Wincenth Matthews Muñoz</strong> (<a href="https://github.com/Riuryk90">Riuryk90</a>). La licencia no concede derechos sobre marcas ni materiales de terceros que usted incorpore a sus informes.</p>
+</main>
+<footer><p>MIT · © 2026 Wincenth Matthews Muñoz</p></footer>
+</body>
+</html>

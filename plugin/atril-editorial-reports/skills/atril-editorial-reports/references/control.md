@@ -4,7 +4,7 @@ Ejecuta estos controles con programas que escribas tú y mirando las páginas. N
 
 ## Cifras
 
-- Extrae todos los números del texto visible del HTML y comprueba que cada uno exista en `cifras.csv` (salvo números de página, de gráfico, de prioridad y fechas).
+- Extrae todos los números del texto visible del HTML y comprueba que cada uno exista en `cifras.csv` (salvo números de página, de gráfico, de prioridad, fechas, límites de eje y cifras que son parte de un nombre, como «mora a 90 días»).
 - Recalcula por una segunda vía las cifras de la portada, el resumen y los titulares.
 - Las partes suman el total; la cascada cierra; los puestos respetan el sentido del indicador; los empates se muestran como empates.
 - Cada comparación verbal («el único», «el mayor», «todos», «ninguno») se comprueba contra los datos completos, no solo contra lo dibujado.

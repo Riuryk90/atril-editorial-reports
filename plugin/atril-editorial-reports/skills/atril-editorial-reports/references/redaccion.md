@@ -21,6 +21,8 @@
 | Recomendación | una acción concreta, apoyada en cifras nombradas | ◇ |
 | Condición metodológica | lo que hay que confirmar antes de comparar o decidir | sin cifras |
 
+◇ se escribe al final de la frase o del rótulo, nunca al comienzo de un titular.
+
 ## Cada cifra se entiende sola
 
 - Siempre con entidad, indicador, período, unidad y, si compara, frente a qué.

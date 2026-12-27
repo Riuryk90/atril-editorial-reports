@@ -27,6 +27,14 @@ Atril es una Skill **hecha solo de instrucciones** que convierte **sus propios d
 | `revision.md` | Hoja de revisión con una columna **Decisión** que completa una persona |
 | `cifras.csv` | De dónde sale cada cifra: origen o fórmula |
 
+## Así se ve
+
+<table>
+<tr><td width="33%"><img src="docs/gallery/01-portada.png" alt="Portada"></td><td width="33%"><img src="docs/gallery/02-resumen.png" alt="Resumen"></td><td width="33%"><img src="docs/gallery/05-cascada.png" alt="Cascada"></td></tr>
+</table>
+
+[Ver la galería](docs/GALLERY.es.md) · [PDF de ejemplo](docs/downloads/benchmark.pdf) (datos ficticios)
+
 ## Estructura del informe
 
 1. Portada: logotipo (si lo entrega), período y título.

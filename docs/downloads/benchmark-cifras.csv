@@ -1,0 +1,694 @@
+﻿id;entidad;indicador;periodo;valor;unidad;texto;origen
+mi.0.25;Banco Austral Horizonte;Margen de intereses;2025;512.4;MUSD;512,4;benchmark-2025.txt, fila 6
+mi.1.25;Banco Ficticio Litoral;Margen de intereses;2025;846.1;MUSD;846,1;benchmark-2025.txt, fila 6
+mi.2.25;Banco Ficticio Pradera;Margen de intereses;2025;455.0;MUSD;455,0;benchmark-2025.txt, fila 6
+mi.3.25;Banco Ficticio Meseta;Margen de intereses;2025;603.2;MUSD;603,2;benchmark-2025.txt, fila 6
+mi.4.25;Banco Ficticio Canal;Margen de intereses;2025;298.7;MUSD;298,7;benchmark-2025.txt, fila 6
+mi.5.25;Banco Ficticio Boreal;Margen de intereses;2025;251.3;MUSD;251,3;benchmark-2025.txt, fila 6
+com.0.25;Banco Austral Horizonte;Comisiones netas;2025;151.2;MUSD;151,2;benchmark-2025.txt, fila 7
+com.1.25;Banco Ficticio Litoral;Comisiones netas;2025;268.9;MUSD;268,9;benchmark-2025.txt, fila 7
+com.2.25;Banco Ficticio Pradera;Comisiones netas;2025;98.4;MUSD;98,4;benchmark-2025.txt, fila 7
+com.3.25;Banco Ficticio Meseta;Comisiones netas;2025;187.5;MUSD;187,5;benchmark-2025.txt, fila 7
+com.4.25;Banco Ficticio Canal;Comisiones netas;2025;76.2;MUSD;76,2;benchmark-2025.txt, fila 7
+com.5.25;Banco Ficticio Boreal;Comisiones netas;2025;58.1;MUSD;58,1;benchmark-2025.txt, fila 7
+otr.0.25;Banco Austral Horizonte;Otros ingresos operativos;2025;48.8;MUSD;48,8;benchmark-2025.txt, fila 8
+otr.1.25;Banco Ficticio Litoral;Otros ingresos operativos;2025;74.0;MUSD;74,0;benchmark-2025.txt, fila 8
+otr.2.25;Banco Ficticio Pradera;Otros ingresos operativos;2025;31.5;MUSD;31,5;benchmark-2025.txt, fila 8
+otr.3.25;Banco Ficticio Meseta;Otros ingresos operativos;2025;55.9;MUSD;55,9;benchmark-2025.txt, fila 8
+otr.4.25;Banco Ficticio Canal;Otros ingresos operativos;2025;20.3;MUSD;20,3;benchmark-2025.txt, fila 8
+otr.5.25;Banco Ficticio Boreal;Otros ingresos operativos;2025;17.4;MUSD;17,4;benchmark-2025.txt, fila 8
+ing.0.25;Banco Austral Horizonte;Ingresos operativos;2025;712.4;MUSD;712,4;benchmark-2025.txt, fila 9
+ing.1.25;Banco Ficticio Litoral;Ingresos operativos;2025;1189.0;MUSD;1.189,0;benchmark-2025.txt, fila 9
+ing.2.25;Banco Ficticio Pradera;Ingresos operativos;2025;584.9;MUSD;584,9;benchmark-2025.txt, fila 9
+ing.3.25;Banco Ficticio Meseta;Ingresos operativos;2025;846.6;MUSD;846,6;benchmark-2025.txt, fila 9
+ing.4.25;Banco Ficticio Canal;Ingresos operativos;2025;395.2;MUSD;395,2;benchmark-2025.txt, fila 9
+ing.5.25;Banco Ficticio Boreal;Ingresos operativos;2025;326.8;MUSD;326,8;benchmark-2025.txt, fila 9
+efi.0.25;Banco Austral Horizonte;Índice de eficiencia;2025;48.9;%;48,9;benchmark-2025.txt, fila 10
+efi.1.25;Banco Ficticio Litoral;Índice de eficiencia;2025;44.6;%;44,6;benchmark-2025.txt, fila 10
+efi.2.25;Banco Ficticio Pradera;Índice de eficiencia;2025;54.2;%;54,2;benchmark-2025.txt, fila 10
+efi.3.25;Banco Ficticio Meseta;Índice de eficiencia;2025;47.5;%;47,5;benchmark-2025.txt, fila 10
+efi.4.25;Banco Ficticio Canal;Índice de eficiencia;2025;56.8;%;56,8;benchmark-2025.txt, fila 10
+efi.5.25;Banco Ficticio Boreal;Índice de eficiencia;2025;58.8;%;58,8;benchmark-2025.txt, fila 10
+tpo.0.25;Banco Austral Horizonte;Tiempo de aprobación de un crédito de consumo;2025;30.0;horas;30;benchmark-2025.txt, fila 11
+tpo.1.25;Banco Ficticio Litoral;Tiempo de aprobación de un crédito de consumo;2025;24.0;horas;24;benchmark-2025.txt, fila 11
+tpo.2.25;Banco Ficticio Pradera;Tiempo de aprobación de un crédito de consumo;2025;46.0;horas;46;benchmark-2025.txt, fila 11
+tpo.3.25;Banco Ficticio Meseta;Tiempo de aprobación de un crédito de consumo;2025;29.0;horas;29;benchmark-2025.txt, fila 11
+tpo.4.25;Banco Ficticio Canal;Tiempo de aprobación de un crédito de consumo;2025;52.0;horas;52;benchmark-2025.txt, fila 11
+tpo.5.25;Banco Ficticio Boreal;Tiempo de aprobación de un crédito de consumo;2025;57.0;horas;57;benchmark-2025.txt, fila 11
+roe.0.25;Banco Austral Horizonte;ROE;2025;13.2;%;13,2;benchmark-2025.txt, fila 12
+roe.1.25;Banco Ficticio Litoral;ROE;2025;14.3;%;14,3;benchmark-2025.txt, fila 12
+roe.2.25;Banco Ficticio Pradera;ROE;2025;10.8;%;10,8;benchmark-2025.txt, fila 12
+roe.3.25;Banco Ficticio Meseta;ROE;2025;12.0;%;12,0;benchmark-2025.txt, fila 12
+roe.4.25;Banco Ficticio Canal;ROE;2025;9.8;%;9,8;benchmark-2025.txt, fila 12
+roe.5.25;Banco Ficticio Boreal;ROE;2025;8.9;%;8,9;benchmark-2025.txt, fila 12
+mor.0.25;Banco Austral Horizonte;Morosidad de 90 días o más;2025;2.31;%;2,31;benchmark-2025.txt, fila 13
+mor.1.25;Banco Ficticio Litoral;Morosidad de 90 días o más;2025;1.97;%;1,97;benchmark-2025.txt, fila 13
+mor.2.25;Banco Ficticio Pradera;Morosidad de 90 días o más;2025;2.71;%;2,71;benchmark-2025.txt, fila 13
+mor.3.25;Banco Ficticio Meseta;Morosidad de 90 días o más;2025;2.1;%;2,10;benchmark-2025.txt, fila 13
+mor.4.25;Banco Ficticio Canal;Morosidad de 90 días o más;2025;3.02;%;3,02;benchmark-2025.txt, fila 13
+mor.5.25;Banco Ficticio Boreal;Morosidad de 90 días o más;2025;3.3;%;3,30;benchmark-2025.txt, fila 13
+cet.0.25;Banco Austral Horizonte;Capital CET1;2025;11.4;%;11,4;benchmark-2025.txt, fila 14
+cet.1.25;Banco Ficticio Litoral;Capital CET1;2025;12.5;%;12,5;benchmark-2025.txt, fila 14
+cet.2.25;Banco Ficticio Pradera;Capital CET1;2025;10.1;%;10,1;benchmark-2025.txt, fila 14
+cet.3.25;Banco Ficticio Meseta;Capital CET1;2025;11.9;%;11,9;benchmark-2025.txt, fila 14
+cet.4.25;Banco Ficticio Canal;Capital CET1;2025;10.6;%;10,6;benchmark-2025.txt, fila 14
+cet.5.25;Banco Ficticio Boreal;Capital CET1;2025;9.6;%;9,6;benchmark-2025.txt, fila 14
+col.0.25;Banco Austral Horizonte;Colocaciones totales;2025;14210.5;MUSD;14.210,5;benchmark-2025.txt, fila 15
+col.1.25;Banco Ficticio Litoral;Colocaciones totales;2025;24903.0;MUSD;24.903,0;benchmark-2025.txt, fila 15
+col.2.25;Banco Ficticio Pradera;Colocaciones totales;2025;9720.6;MUSD;9.720,6;benchmark-2025.txt, fila 15
+col.3.25;Banco Ficticio Meseta;Colocaciones totales;2025;16410.9;MUSD;16.410,9;benchmark-2025.txt, fila 15
+col.4.25;Banco Ficticio Canal;Colocaciones totales;2025;7610.2;MUSD;7.610,2;benchmark-2025.txt, fila 15
+col.5.25;Banco Ficticio Boreal;Colocaciones totales;2025;7012.8;MUSD;7.012,8;benchmark-2025.txt, fila 15
+dep.0.25;Banco Austral Horizonte;Depósitos totales;2025;12020.3;MUSD;12.020,3;benchmark-2025.txt, fila 16
+dep.1.25;Banco Ficticio Litoral;Depósitos totales;2025;19460.7;MUSD;19.460,7;benchmark-2025.txt, fila 16
+dep.2.25;Banco Ficticio Pradera;Depósitos totales;2025;8411.0;MUSD;8.411,0;benchmark-2025.txt, fila 16
+dep.3.25;Banco Ficticio Meseta;Depósitos totales;2025;13980.0;MUSD;13.980,0;benchmark-2025.txt, fila 16
+dep.4.25;Banco Ficticio Canal;Depósitos totales;2025;5890.4;MUSD;5.890,4;benchmark-2025.txt, fila 16
+dep.5.25;Banco Ficticio Boreal;Depósitos totales;2025;5602.0;MUSD;5.602,0;benchmark-2025.txt, fila 16
+cli.0.25;Banco Austral Horizonte;Clientes activos;2025;1204.0;miles;1.204;benchmark-2025.txt, fila 17
+cli.1.25;Banco Ficticio Litoral;Clientes activos;2025;2102.0;miles;2.102;benchmark-2025.txt, fila 17
+cli.2.25;Banco Ficticio Pradera;Clientes activos;2025;741.0;miles;741;benchmark-2025.txt, fila 17
+cli.3.25;Banco Ficticio Meseta;Clientes activos;2025;1402.0;miles;1.402;benchmark-2025.txt, fila 17
+cli.4.25;Banco Ficticio Canal;Clientes activos;2025;588.0;miles;588;benchmark-2025.txt, fila 17
+cli.5.25;Banco Ficticio Boreal;Clientes activos;2025;431.0;miles;431;benchmark-2025.txt, fila 17
+dig.0.25;Banco Austral Horizonte;Clientes que usan canales digitales;2025;61.4;%;61,4;benchmark-2025.txt, fila 18
+dig.1.25;Banco Ficticio Litoral;Clientes que usan canales digitales;2025;70.9;%;70,9;benchmark-2025.txt, fila 18
+dig.2.25;Banco Ficticio Pradera;Clientes que usan canales digitales;2025;41.1;%;41,1;benchmark-2025.txt, fila 18
+dig.3.25;Banco Ficticio Meseta;Clientes que usan canales digitales;2025;64.0;%;64,0;benchmark-2025.txt, fila 18
+dig.4.25;Banco Ficticio Canal;Clientes que usan canales digitales;2025;47.3;%;47,3;benchmark-2025.txt, fila 18
+dig.5.25;Banco Ficticio Boreal;Clientes que usan canales digitales;2025;48.1;%;48,1;benchmark-2025.txt, fila 18
+mi.0.26;Banco Austral Horizonte;Margen de intereses;2026;559.8;MUSD;559,8;benchmark-2026.txt, fila 6
+mi.1.26;Banco Ficticio Litoral;Margen de intereses;2026;871.5;MUSD;871,5;benchmark-2026.txt, fila 6
+mi.2.26;Banco Ficticio Pradera;Margen de intereses;2026;468.2;MUSD;468,2;benchmark-2026.txt, fila 6
+mi.3.26;Banco Ficticio Meseta;Margen de intereses;2026;617.0;MUSD;617,0;benchmark-2026.txt, fila 6
+mi.4.26;Banco Ficticio Canal;Margen de intereses;2026;301.1;MUSD;301,1;benchmark-2026.txt, fila 6
+mi.5.26;Banco Ficticio Boreal;Margen de intereses;2026;262.9;MUSD;262,9;benchmark-2026.txt, fila 6
+com.0.26;Banco Austral Horizonte;Comisiones netas;2026;170.9;MUSD;170,9;benchmark-2026.txt, fila 7
+com.1.26;Banco Ficticio Litoral;Comisiones netas;2026;281.4;MUSD;281,4;benchmark-2026.txt, fila 7
+com.2.26;Banco Ficticio Pradera;Comisiones netas;2026;101.0;MUSD;101,0;benchmark-2026.txt, fila 7
+com.3.26;Banco Ficticio Meseta;Comisiones netas;2026;186.1;MUSD;186,1;benchmark-2026.txt, fila 7
+com.4.26;Banco Ficticio Canal;Comisiones netas;2026;83.4;MUSD;83,4;benchmark-2026.txt, fila 7
+com.5.26;Banco Ficticio Boreal;Comisiones netas;2026;61.7;MUSD;61,7;benchmark-2026.txt, fila 7
+otr.0.26;Banco Austral Horizonte;Otros ingresos operativos;2026;44.1;MUSD;44,1;benchmark-2026.txt, fila 8
+otr.1.26;Banco Ficticio Litoral;Otros ingresos operativos;2026;79.2;MUSD;79,2;benchmark-2026.txt, fila 8
+otr.2.26;Banco Ficticio Pradera;Otros ingresos operativos;2026;33.0;MUSD;33,0;benchmark-2026.txt, fila 8
+otr.3.26;Banco Ficticio Meseta;Otros ingresos operativos;2026;57.4;MUSD;57,4;benchmark-2026.txt, fila 8
+otr.4.26;Banco Ficticio Canal;Otros ingresos operativos;2026;22.8;MUSD;22,8;benchmark-2026.txt, fila 8
+otr.5.26;Banco Ficticio Boreal;Otros ingresos operativos;2026;18.0;MUSD;18,0;benchmark-2026.txt, fila 8
+ing.0.26;Banco Austral Horizonte;Ingresos operativos;2026;774.8;MUSD;774,8;benchmark-2026.txt, fila 9
+ing.1.26;Banco Ficticio Litoral;Ingresos operativos;2026;1232.1;MUSD;1.232,1;benchmark-2026.txt, fila 9
+ing.2.26;Banco Ficticio Pradera;Ingresos operativos;2026;602.2;MUSD;602,2;benchmark-2026.txt, fila 9
+ing.3.26;Banco Ficticio Meseta;Ingresos operativos;2026;860.5;MUSD;860,5;benchmark-2026.txt, fila 9
+ing.4.26;Banco Ficticio Canal;Ingresos operativos;2026;407.3;MUSD;407,3;benchmark-2026.txt, fila 9
+ing.5.26;Banco Ficticio Boreal;Ingresos operativos;2026;342.6;MUSD;342,6;benchmark-2026.txt, fila 9
+efi.0.26;Banco Austral Horizonte;Índice de eficiencia;2026;45.6;%;45,6;benchmark-2026.txt, fila 10
+efi.1.26;Banco Ficticio Litoral;Índice de eficiencia;2026;44.1;%;44,1;benchmark-2026.txt, fila 10
+efi.2.26;Banco Ficticio Pradera;Índice de eficiencia;2026;53.0;%;53,0;benchmark-2026.txt, fila 10
+efi.3.26;Banco Ficticio Meseta;Índice de eficiencia;2026;47.9;%;47,9;benchmark-2026.txt, fila 10
+efi.4.26;Banco Ficticio Canal;Índice de eficiencia;2026;55.1;%;55,1;benchmark-2026.txt, fila 10
+efi.5.26;Banco Ficticio Boreal;Índice de eficiencia;2026;58.2;%;58,2;benchmark-2026.txt, fila 10
+tpo.0.26;Banco Austral Horizonte;Tiempo de aprobación de un crédito de consumo;2026;18.0;horas;18;benchmark-2026.txt, fila 11
+tpo.1.26;Banco Ficticio Litoral;Tiempo de aprobación de un crédito de consumo;2026;21.0;horas;21;benchmark-2026.txt, fila 11
+tpo.2.26;Banco Ficticio Pradera;Tiempo de aprobación de un crédito de consumo;2026;39.0;horas;39;benchmark-2026.txt, fila 11
+tpo.3.26;Banco Ficticio Meseta;Tiempo de aprobación de un crédito de consumo;2026;27.0;horas;27;benchmark-2026.txt, fila 11
+tpo.4.26;Banco Ficticio Canal;Tiempo de aprobación de un crédito de consumo;2026;45.0;horas;45;benchmark-2026.txt, fila 11
+tpo.5.26;Banco Ficticio Boreal;Tiempo de aprobación de un crédito de consumo;2026;44.0;horas;44;benchmark-2026.txt, fila 11
+roe.0.26;Banco Austral Horizonte;ROE;2026;14.6;%;14,6;benchmark-2026.txt, fila 12
+roe.1.26;Banco Ficticio Litoral;ROE;2026;14.5;%;14,5;benchmark-2026.txt, fila 12
+roe.2.26;Banco Ficticio Pradera;ROE;2026;11.1;%;11,1;benchmark-2026.txt, fila 12
+roe.3.26;Banco Ficticio Meseta;ROE;2026;12.2;%;12,2;benchmark-2026.txt, fila 12
+roe.4.26;Banco Ficticio Canal;ROE;2026;10.4;%;10,4;benchmark-2026.txt, fila 12
+roe.5.26;Banco Ficticio Boreal;ROE;2026;9.3;%;9,3;benchmark-2026.txt, fila 12
+mor.0.26;Banco Austral Horizonte;Morosidad de 90 días o más;2026;2.12;%;2,12;benchmark-2026.txt, fila 13
+mor.1.26;Banco Ficticio Litoral;Morosidad de 90 días o más;2026;1.99;%;1,99;benchmark-2026.txt, fila 13
+mor.2.26;Banco Ficticio Pradera;Morosidad de 90 días o más;2026;2.78;%;2,78;benchmark-2026.txt, fila 13
+mor.3.26;Banco Ficticio Meseta;Morosidad de 90 días o más;2026;2.16;%;2,16;benchmark-2026.txt, fila 13
+mor.4.26;Banco Ficticio Canal;Morosidad de 90 días o más;2026;2.88;%;2,88;benchmark-2026.txt, fila 13
+mor.5.26;Banco Ficticio Boreal;Morosidad de 90 días o más;2026;3.35;%;3,35;benchmark-2026.txt, fila 13
+cet.0.26;Banco Austral Horizonte;Capital CET1;2026;12.0;%;12,0;benchmark-2026.txt, fila 14
+cet.1.26;Banco Ficticio Litoral;Capital CET1;2026;12.8;%;12,8;benchmark-2026.txt, fila 14
+cet.2.26;Banco Ficticio Pradera;Capital CET1;2026;10.4;%;10,4;benchmark-2026.txt, fila 14
+cet.3.26;Banco Ficticio Meseta;Capital CET1;2026;11.7;%;11,7;benchmark-2026.txt, fila 14
+cet.4.26;Banco Ficticio Canal;Capital CET1;2026;10.9;%;10,9;benchmark-2026.txt, fila 14
+cet.5.26;Banco Ficticio Boreal;Capital CET1;2026;10.2;%;10,2;benchmark-2026.txt, fila 14
+col.0.26;Banco Austral Horizonte;Colocaciones totales;2026;15388.0;MUSD;15.388,0;benchmark-2026.txt, fila 15
+col.1.26;Banco Ficticio Litoral;Colocaciones totales;2026;25851.4;MUSD;25.851,4;benchmark-2026.txt, fila 15
+col.2.26;Banco Ficticio Pradera;Colocaciones totales;2026;9933.9;MUSD;9.933,9;benchmark-2026.txt, fila 15
+col.3.26;Banco Ficticio Meseta;Colocaciones totales;2026;16418.9;MUSD;16.418,9;benchmark-2026.txt, fila 15
+col.4.26;Banco Ficticio Canal;Colocaciones totales;2026;7998.0;MUSD;7.998,0;benchmark-2026.txt, fila 15
+col.5.26;Banco Ficticio Boreal;Colocaciones totales;2026;7301.4;MUSD;7.301,4;benchmark-2026.txt, fila 15
+dep.0.26;Banco Austral Horizonte;Depósitos totales;2026;12980.7;MUSD;12.980,7;benchmark-2026.txt, fila 16
+dep.1.26;Banco Ficticio Litoral;Depósitos totales;2026;20101.2;MUSD;20.101,2;benchmark-2026.txt, fila 16
+dep.2.26;Banco Ficticio Pradera;Depósitos totales;2026;8254.3;MUSD;8.254,3;benchmark-2026.txt, fila 16
+dep.3.26;Banco Ficticio Meseta;Depósitos totales;2026;14020.5;MUSD;14.020,5;benchmark-2026.txt, fila 16
+dep.4.26;Banco Ficticio Canal;Depósitos totales;2026;6120.9;MUSD;6.120,9;benchmark-2026.txt, fila 16
+dep.5.26;Banco Ficticio Boreal;Depósitos totales;2026;5690.0;MUSD;5.690,0;benchmark-2026.txt, fila 16
+cli.0.26;Banco Austral Horizonte;Clientes activos;2026;1355.0;miles;1.355;benchmark-2026.txt, fila 17
+cli.1.26;Banco Ficticio Litoral;Clientes activos;2026;2041.0;miles;2.041;benchmark-2026.txt, fila 17
+cli.2.26;Banco Ficticio Pradera;Clientes activos;2026;812.0;miles;812;benchmark-2026.txt, fila 17
+cli.3.26;Banco Ficticio Meseta;Clientes activos;2026;1428.0;miles;1.428;benchmark-2026.txt, fila 17
+cli.4.26;Banco Ficticio Canal;Clientes activos;2026;601.0;miles;601;benchmark-2026.txt, fila 17
+cli.5.26;Banco Ficticio Boreal;Clientes activos;2026;455.0;miles;455;benchmark-2026.txt, fila 17
+dig.0.26;Banco Austral Horizonte;Clientes que usan canales digitales;2026;69.8;%;69,8;benchmark-2026.txt, fila 18
+dig.1.26;Banco Ficticio Litoral;Clientes que usan canales digitales;2026;72.1;%;72,1;benchmark-2026.txt, fila 18
+dig.2.26;Banco Ficticio Pradera;Clientes que usan canales digitales;2026;58.6;%;58,6;benchmark-2026.txt, fila 18
+dig.3.26;Banco Ficticio Meseta;Clientes que usan canales digitales;2026;66.0;%;66,0;benchmark-2026.txt, fila 18
+dig.4.26;Banco Ficticio Canal;Clientes que usan canales digitales;2026;52.0;%;52,0;benchmark-2026.txt, fila 18
+dig.5.26;Banco Ficticio Boreal;Clientes que usan canales digitales;2026;50.0;%;50,0;benchmark-2026.txt, fila 18
+pos.mi.0.25;Banco Austral Horizonte;Margen de intereses;2025;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.mi.1.25;Banco Ficticio Litoral;Margen de intereses;2025;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.mi.2.25;Banco Ficticio Pradera;Margen de intereses;2025;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+pos.mi.3.25;Banco Ficticio Meseta;Margen de intereses;2025;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.mi.4.25;Banco Ficticio Canal;Margen de intereses;2025;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.mi.5.25;Banco Ficticio Boreal;Margen de intereses;2025;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+med.mi.25;Mediana de las seis;Margen de intereses;2025;483.7;MUSD;483,7;mediana de las seis entidades
+pos.mi.0.26;Banco Austral Horizonte;Margen de intereses;2026;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.mi.1.26;Banco Ficticio Litoral;Margen de intereses;2026;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.mi.2.26;Banco Ficticio Pradera;Margen de intereses;2026;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+pos.mi.3.26;Banco Ficticio Meseta;Margen de intereses;2026;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.mi.4.26;Banco Ficticio Canal;Margen de intereses;2026;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.mi.5.26;Banco Ficticio Boreal;Margen de intereses;2026;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+med.mi.26;Mediana de las seis;Margen de intereses;2026;514.0;MUSD;514,0;mediana de las seis entidades
+d.mi.0;Banco Austral Horizonte;Margen de intereses;2026 vs 2025;47.39999999999998;MUSD;+47,4;mi.0.26 - mi.0.25
+ad.mi.0;Banco Austral Horizonte;Margen de intereses;2026 vs 2025;47.39999999999998;MUSD;47,4;|d.mi.0|
+p.mi.0;Banco Austral Horizonte;Margen de intereses;2026 vs 2025;9.250585480093676;%;+9,3 %;mi.0.26 / mi.0.25 - 1
+ap.mi.0;Banco Austral Horizonte;Margen de intereses;2026 vs 2025;9.250585480093676;%;9,3 %;|p.mi.0|
+d.mi.1;Banco Ficticio Litoral;Margen de intereses;2026 vs 2025;25.399999999999977;MUSD;+25,4;mi.1.26 - mi.1.25
+ad.mi.1;Banco Ficticio Litoral;Margen de intereses;2026 vs 2025;25.399999999999977;MUSD;25,4;|d.mi.1|
+p.mi.1;Banco Ficticio Litoral;Margen de intereses;2026 vs 2025;3.0020092187684533;%;+3,0 %;mi.1.26 / mi.1.25 - 1
+ap.mi.1;Banco Ficticio Litoral;Margen de intereses;2026 vs 2025;3.0020092187684533;%;3,0 %;|p.mi.1|
+d.mi.2;Banco Ficticio Pradera;Margen de intereses;2026 vs 2025;13.199999999999989;MUSD;+13,2;mi.2.26 - mi.2.25
+ad.mi.2;Banco Ficticio Pradera;Margen de intereses;2026 vs 2025;13.199999999999989;MUSD;13,2;|d.mi.2|
+p.mi.2;Banco Ficticio Pradera;Margen de intereses;2026 vs 2025;2.9010989010989086;%;+2,9 %;mi.2.26 / mi.2.25 - 1
+ap.mi.2;Banco Ficticio Pradera;Margen de intereses;2026 vs 2025;2.9010989010989086;%;2,9 %;|p.mi.2|
+d.mi.3;Banco Ficticio Meseta;Margen de intereses;2026 vs 2025;13.799999999999955;MUSD;+13,8;mi.3.26 - mi.3.25
+ad.mi.3;Banco Ficticio Meseta;Margen de intereses;2026 vs 2025;13.799999999999955;MUSD;13,8;|d.mi.3|
+p.mi.3;Banco Ficticio Meseta;Margen de intereses;2026 vs 2025;2.287798408488051;%;+2,3 %;mi.3.26 / mi.3.25 - 1
+ap.mi.3;Banco Ficticio Meseta;Margen de intereses;2026 vs 2025;2.287798408488051;%;2,3 %;|p.mi.3|
+d.mi.4;Banco Ficticio Canal;Margen de intereses;2026 vs 2025;2.400000000000034;MUSD;+2,4;mi.4.26 - mi.4.25
+ad.mi.4;Banco Ficticio Canal;Margen de intereses;2026 vs 2025;2.400000000000034;MUSD;2,4;|d.mi.4|
+p.mi.4;Banco Ficticio Canal;Margen de intereses;2026 vs 2025;0.803481754268498;%;+0,8 %;mi.4.26 / mi.4.25 - 1
+ap.mi.4;Banco Ficticio Canal;Margen de intereses;2026 vs 2025;0.803481754268498;%;0,8 %;|p.mi.4|
+d.mi.5;Banco Ficticio Boreal;Margen de intereses;2026 vs 2025;11.599999999999966;MUSD;+11,6;mi.5.26 - mi.5.25
+ad.mi.5;Banco Ficticio Boreal;Margen de intereses;2026 vs 2025;11.599999999999966;MUSD;11,6;|d.mi.5|
+p.mi.5;Banco Ficticio Boreal;Margen de intereses;2026 vs 2025;4.615996816553913;%;+4,6 %;mi.5.26 / mi.5.25 - 1
+ap.mi.5;Banco Ficticio Boreal;Margen de intereses;2026 vs 2025;4.615996816553913;%;4,6 %;|p.mi.5|
+pos.com.0.25;Banco Austral Horizonte;Comisiones netas;2025;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.com.1.25;Banco Ficticio Litoral;Comisiones netas;2025;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.com.2.25;Banco Ficticio Pradera;Comisiones netas;2025;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+pos.com.3.25;Banco Ficticio Meseta;Comisiones netas;2025;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.com.4.25;Banco Ficticio Canal;Comisiones netas;2025;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.com.5.25;Banco Ficticio Boreal;Comisiones netas;2025;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+med.com.25;Mediana de las seis;Comisiones netas;2025;124.8;MUSD;124,8;mediana de las seis entidades
+pos.com.0.26;Banco Austral Horizonte;Comisiones netas;2026;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.com.1.26;Banco Ficticio Litoral;Comisiones netas;2026;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.com.2.26;Banco Ficticio Pradera;Comisiones netas;2026;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+pos.com.3.26;Banco Ficticio Meseta;Comisiones netas;2026;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.com.4.26;Banco Ficticio Canal;Comisiones netas;2026;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.com.5.26;Banco Ficticio Boreal;Comisiones netas;2026;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+med.com.26;Mediana de las seis;Comisiones netas;2026;135.95;MUSD;135,9;mediana de las seis entidades
+d.com.0;Banco Austral Horizonte;Comisiones netas;2026 vs 2025;19.700000000000017;MUSD;+19,7;com.0.26 - com.0.25
+ad.com.0;Banco Austral Horizonte;Comisiones netas;2026 vs 2025;19.700000000000017;MUSD;19,7;|d.com.0|
+p.com.0;Banco Austral Horizonte;Comisiones netas;2026 vs 2025;13.029100529100536;%;+13,0 %;com.0.26 / com.0.25 - 1
+ap.com.0;Banco Austral Horizonte;Comisiones netas;2026 vs 2025;13.029100529100536;%;13,0 %;|p.com.0|
+d.com.1;Banco Ficticio Litoral;Comisiones netas;2026 vs 2025;12.5;MUSD;+12,5;com.1.26 - com.1.25
+ad.com.1;Banco Ficticio Litoral;Comisiones netas;2026 vs 2025;12.5;MUSD;12,5;|d.com.1|
+p.com.1;Banco Ficticio Litoral;Comisiones netas;2026 vs 2025;4.6485682409817874;%;+4,6 %;com.1.26 / com.1.25 - 1
+ap.com.1;Banco Ficticio Litoral;Comisiones netas;2026 vs 2025;4.6485682409817874;%;4,6 %;|p.com.1|
+d.com.2;Banco Ficticio Pradera;Comisiones netas;2026 vs 2025;2.5999999999999943;MUSD;+2,6;com.2.26 - com.2.25
+ad.com.2;Banco Ficticio Pradera;Comisiones netas;2026 vs 2025;2.5999999999999943;MUSD;2,6;|d.com.2|
+p.com.2;Banco Ficticio Pradera;Comisiones netas;2026 vs 2025;2.6422764227642226;%;+2,6 %;com.2.26 / com.2.25 - 1
+ap.com.2;Banco Ficticio Pradera;Comisiones netas;2026 vs 2025;2.6422764227642226;%;2,6 %;|p.com.2|
+d.com.3;Banco Ficticio Meseta;Comisiones netas;2026 vs 2025;-1.4000000000000057;MUSD;−1,4;com.3.26 - com.3.25
+ad.com.3;Banco Ficticio Meseta;Comisiones netas;2026 vs 2025;1.4000000000000057;MUSD;1,4;|d.com.3|
+p.com.3;Banco Ficticio Meseta;Comisiones netas;2026 vs 2025;-0.7466666666666733;%;−0,7 %;com.3.26 / com.3.25 - 1
+ap.com.3;Banco Ficticio Meseta;Comisiones netas;2026 vs 2025;0.7466666666666733;%;0,7 %;|p.com.3|
+d.com.4;Banco Ficticio Canal;Comisiones netas;2026 vs 2025;7.200000000000003;MUSD;+7,2;com.4.26 - com.4.25
+ad.com.4;Banco Ficticio Canal;Comisiones netas;2026 vs 2025;7.200000000000003;MUSD;7,2;|d.com.4|
+p.com.4;Banco Ficticio Canal;Comisiones netas;2026 vs 2025;9.4488188976378;%;+9,4 %;com.4.26 / com.4.25 - 1
+ap.com.4;Banco Ficticio Canal;Comisiones netas;2026 vs 2025;9.4488188976378;%;9,4 %;|p.com.4|
+d.com.5;Banco Ficticio Boreal;Comisiones netas;2026 vs 2025;3.6000000000000014;MUSD;+3,6;com.5.26 - com.5.25
+ad.com.5;Banco Ficticio Boreal;Comisiones netas;2026 vs 2025;3.6000000000000014;MUSD;3,6;|d.com.5|
+p.com.5;Banco Ficticio Boreal;Comisiones netas;2026 vs 2025;6.196213425129082;%;+6,2 %;com.5.26 / com.5.25 - 1
+ap.com.5;Banco Ficticio Boreal;Comisiones netas;2026 vs 2025;6.196213425129082;%;6,2 %;|p.com.5|
+pos.otr.0.25;Banco Austral Horizonte;Otros ingresos operativos;2025;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.otr.1.25;Banco Ficticio Litoral;Otros ingresos operativos;2025;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.otr.2.25;Banco Ficticio Pradera;Otros ingresos operativos;2025;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+pos.otr.3.25;Banco Ficticio Meseta;Otros ingresos operativos;2025;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.otr.4.25;Banco Ficticio Canal;Otros ingresos operativos;2025;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.otr.5.25;Banco Ficticio Boreal;Otros ingresos operativos;2025;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+med.otr.25;Mediana de las seis;Otros ingresos operativos;2025;40.15;MUSD;40,1;mediana de las seis entidades
+pos.otr.0.26;Banco Austral Horizonte;Otros ingresos operativos;2026;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.otr.1.26;Banco Ficticio Litoral;Otros ingresos operativos;2026;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.otr.2.26;Banco Ficticio Pradera;Otros ingresos operativos;2026;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+pos.otr.3.26;Banco Ficticio Meseta;Otros ingresos operativos;2026;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.otr.4.26;Banco Ficticio Canal;Otros ingresos operativos;2026;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.otr.5.26;Banco Ficticio Boreal;Otros ingresos operativos;2026;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+med.otr.26;Mediana de las seis;Otros ingresos operativos;2026;38.55;MUSD;38,5;mediana de las seis entidades
+d.otr.0;Banco Austral Horizonte;Otros ingresos operativos;2026 vs 2025;-4.699999999999996;MUSD;−4,7;otr.0.26 - otr.0.25
+ad.otr.0;Banco Austral Horizonte;Otros ingresos operativos;2026 vs 2025;4.699999999999996;MUSD;4,7;|d.otr.0|
+p.otr.0;Banco Austral Horizonte;Otros ingresos operativos;2026 vs 2025;-9.631147540983598;%;−9,6 %;otr.0.26 / otr.0.25 - 1
+ap.otr.0;Banco Austral Horizonte;Otros ingresos operativos;2026 vs 2025;9.631147540983598;%;9,6 %;|p.otr.0|
+d.otr.1;Banco Ficticio Litoral;Otros ingresos operativos;2026 vs 2025;5.200000000000003;MUSD;+5,2;otr.1.26 - otr.1.25
+ad.otr.1;Banco Ficticio Litoral;Otros ingresos operativos;2026 vs 2025;5.200000000000003;MUSD;5,2;|d.otr.1|
+p.otr.1;Banco Ficticio Litoral;Otros ingresos operativos;2026 vs 2025;7.027027027027022;%;+7,0 %;otr.1.26 / otr.1.25 - 1
+ap.otr.1;Banco Ficticio Litoral;Otros ingresos operativos;2026 vs 2025;7.027027027027022;%;7,0 %;|p.otr.1|
+d.otr.2;Banco Ficticio Pradera;Otros ingresos operativos;2026 vs 2025;1.5;MUSD;+1,5;otr.2.26 - otr.2.25
+ad.otr.2;Banco Ficticio Pradera;Otros ingresos operativos;2026 vs 2025;1.5;MUSD;1,5;|d.otr.2|
+p.otr.2;Banco Ficticio Pradera;Otros ingresos operativos;2026 vs 2025;4.761904761904767;%;+4,8 %;otr.2.26 / otr.2.25 - 1
+ap.otr.2;Banco Ficticio Pradera;Otros ingresos operativos;2026 vs 2025;4.761904761904767;%;4,8 %;|p.otr.2|
+d.otr.3;Banco Ficticio Meseta;Otros ingresos operativos;2026 vs 2025;1.5;MUSD;+1,5;otr.3.26 - otr.3.25
+ad.otr.3;Banco Ficticio Meseta;Otros ingresos operativos;2026 vs 2025;1.5;MUSD;1,5;|d.otr.3|
+p.otr.3;Banco Ficticio Meseta;Otros ingresos operativos;2026 vs 2025;2.683363148479434;%;+2,7 %;otr.3.26 / otr.3.25 - 1
+ap.otr.3;Banco Ficticio Meseta;Otros ingresos operativos;2026 vs 2025;2.683363148479434;%;2,7 %;|p.otr.3|
+d.otr.4;Banco Ficticio Canal;Otros ingresos operativos;2026 vs 2025;2.5;MUSD;+2,5;otr.4.26 - otr.4.25
+ad.otr.4;Banco Ficticio Canal;Otros ingresos operativos;2026 vs 2025;2.5;MUSD;2,5;|d.otr.4|
+p.otr.4;Banco Ficticio Canal;Otros ingresos operativos;2026 vs 2025;12.315270935960587;%;+12,3 %;otr.4.26 / otr.4.25 - 1
+ap.otr.4;Banco Ficticio Canal;Otros ingresos operativos;2026 vs 2025;12.315270935960587;%;12,3 %;|p.otr.4|
+d.otr.5;Banco Ficticio Boreal;Otros ingresos operativos;2026 vs 2025;0.6000000000000014;MUSD;+0,6;otr.5.26 - otr.5.25
+ad.otr.5;Banco Ficticio Boreal;Otros ingresos operativos;2026 vs 2025;0.6000000000000014;MUSD;0,6;|d.otr.5|
+p.otr.5;Banco Ficticio Boreal;Otros ingresos operativos;2026 vs 2025;3.4482758620689724;%;+3,4 %;otr.5.26 / otr.5.25 - 1
+ap.otr.5;Banco Ficticio Boreal;Otros ingresos operativos;2026 vs 2025;3.4482758620689724;%;3,4 %;|p.otr.5|
+pos.ing.0.25;Banco Austral Horizonte;Ingresos operativos;2025;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.ing.1.25;Banco Ficticio Litoral;Ingresos operativos;2025;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.ing.2.25;Banco Ficticio Pradera;Ingresos operativos;2025;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+pos.ing.3.25;Banco Ficticio Meseta;Ingresos operativos;2025;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.ing.4.25;Banco Ficticio Canal;Ingresos operativos;2025;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.ing.5.25;Banco Ficticio Boreal;Ingresos operativos;2025;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+med.ing.25;Mediana de las seis;Ingresos operativos;2025;648.65;MUSD;648,6;mediana de las seis entidades
+pos.ing.0.26;Banco Austral Horizonte;Ingresos operativos;2026;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.ing.1.26;Banco Ficticio Litoral;Ingresos operativos;2026;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.ing.2.26;Banco Ficticio Pradera;Ingresos operativos;2026;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+pos.ing.3.26;Banco Ficticio Meseta;Ingresos operativos;2026;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.ing.4.26;Banco Ficticio Canal;Ingresos operativos;2026;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.ing.5.26;Banco Ficticio Boreal;Ingresos operativos;2026;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+med.ing.26;Mediana de las seis;Ingresos operativos;2026;688.5;MUSD;688,5;mediana de las seis entidades
+d.ing.0;Banco Austral Horizonte;Ingresos operativos;2026 vs 2025;62.39999999999998;MUSD;+62,4;ing.0.26 - ing.0.25
+ad.ing.0;Banco Austral Horizonte;Ingresos operativos;2026 vs 2025;62.39999999999998;MUSD;62,4;|d.ing.0|
+p.ing.0;Banco Austral Horizonte;Ingresos operativos;2026 vs 2025;8.75912408759123;%;+8,8 %;ing.0.26 / ing.0.25 - 1
+ap.ing.0;Banco Austral Horizonte;Ingresos operativos;2026 vs 2025;8.75912408759123;%;8,8 %;|p.ing.0|
+d.ing.1;Banco Ficticio Litoral;Ingresos operativos;2026 vs 2025;43.09999999999991;MUSD;+43,1;ing.1.26 - ing.1.25
+ad.ing.1;Banco Ficticio Litoral;Ingresos operativos;2026 vs 2025;43.09999999999991;MUSD;43,1;|d.ing.1|
+p.ing.1;Banco Ficticio Litoral;Ingresos operativos;2026 vs 2025;3.624894869638351;%;+3,6 %;ing.1.26 / ing.1.25 - 1
+ap.ing.1;Banco Ficticio Litoral;Ingresos operativos;2026 vs 2025;3.624894869638351;%;3,6 %;|p.ing.1|
+d.ing.2;Banco Ficticio Pradera;Ingresos operativos;2026 vs 2025;17.300000000000068;MUSD;+17,3;ing.2.26 - ing.2.25
+ad.ing.2;Banco Ficticio Pradera;Ingresos operativos;2026 vs 2025;17.300000000000068;MUSD;17,3;|d.ing.2|
+p.ing.2;Banco Ficticio Pradera;Ingresos operativos;2026 vs 2025;2.957770559069939;%;+3,0 %;ing.2.26 / ing.2.25 - 1
+ap.ing.2;Banco Ficticio Pradera;Ingresos operativos;2026 vs 2025;2.957770559069939;%;3,0 %;|p.ing.2|
+d.ing.3;Banco Ficticio Meseta;Ingresos operativos;2026 vs 2025;13.899999999999977;MUSD;+13,9;ing.3.26 - ing.3.25
+ad.ing.3;Banco Ficticio Meseta;Ingresos operativos;2026 vs 2025;13.899999999999977;MUSD;13,9;|d.ing.3|
+p.ing.3;Banco Ficticio Meseta;Ingresos operativos;2026 vs 2025;1.641861563902669;%;+1,6 %;ing.3.26 / ing.3.25 - 1
+ap.ing.3;Banco Ficticio Meseta;Ingresos operativos;2026 vs 2025;1.641861563902669;%;1,6 %;|p.ing.3|
+d.ing.4;Banco Ficticio Canal;Ingresos operativos;2026 vs 2025;12.100000000000023;MUSD;+12,1;ing.4.26 - ing.4.25
+ad.ing.4;Banco Ficticio Canal;Ingresos operativos;2026 vs 2025;12.100000000000023;MUSD;12,1;|d.ing.4|
+p.ing.4;Banco Ficticio Canal;Ingresos operativos;2026 vs 2025;3.0617408906882693;%;+3,1 %;ing.4.26 / ing.4.25 - 1
+ap.ing.4;Banco Ficticio Canal;Ingresos operativos;2026 vs 2025;3.0617408906882693;%;3,1 %;|p.ing.4|
+d.ing.5;Banco Ficticio Boreal;Ingresos operativos;2026 vs 2025;15.800000000000011;MUSD;+15,8;ing.5.26 - ing.5.25
+ad.ing.5;Banco Ficticio Boreal;Ingresos operativos;2026 vs 2025;15.800000000000011;MUSD;15,8;|d.ing.5|
+p.ing.5;Banco Ficticio Boreal;Ingresos operativos;2026 vs 2025;4.834761321909431;%;+4,8 %;ing.5.26 / ing.5.25 - 1
+ap.ing.5;Banco Ficticio Boreal;Ingresos operativos;2026 vs 2025;4.834761321909431;%;4,8 %;|p.ing.5|
+pos.efi.0.25;Banco Austral Horizonte;Índice de eficiencia;2025;3;puesto;3.º;orden de los seis valores (menor es mejor)
+pos.efi.1.25;Banco Ficticio Litoral;Índice de eficiencia;2025;1;puesto;1.º;orden de los seis valores (menor es mejor)
+pos.efi.2.25;Banco Ficticio Pradera;Índice de eficiencia;2025;4;puesto;4.º;orden de los seis valores (menor es mejor)
+pos.efi.3.25;Banco Ficticio Meseta;Índice de eficiencia;2025;2;puesto;2.º;orden de los seis valores (menor es mejor)
+pos.efi.4.25;Banco Ficticio Canal;Índice de eficiencia;2025;5;puesto;5.º;orden de los seis valores (menor es mejor)
+pos.efi.5.25;Banco Ficticio Boreal;Índice de eficiencia;2025;6;puesto;6.º;orden de los seis valores (menor es mejor)
+med.efi.25;Mediana de las seis;Índice de eficiencia;2025;51.55;%;51,5;mediana de las seis entidades
+pos.efi.0.26;Banco Austral Horizonte;Índice de eficiencia;2026;2;puesto;2.º;orden de los seis valores (menor es mejor)
+pos.efi.1.26;Banco Ficticio Litoral;Índice de eficiencia;2026;1;puesto;1.º;orden de los seis valores (menor es mejor)
+pos.efi.2.26;Banco Ficticio Pradera;Índice de eficiencia;2026;4;puesto;4.º;orden de los seis valores (menor es mejor)
+pos.efi.3.26;Banco Ficticio Meseta;Índice de eficiencia;2026;3;puesto;3.º;orden de los seis valores (menor es mejor)
+pos.efi.4.26;Banco Ficticio Canal;Índice de eficiencia;2026;5;puesto;5.º;orden de los seis valores (menor es mejor)
+pos.efi.5.26;Banco Ficticio Boreal;Índice de eficiencia;2026;6;puesto;6.º;orden de los seis valores (menor es mejor)
+med.efi.26;Mediana de las seis;Índice de eficiencia;2026;50.45;%;50,5;mediana de las seis entidades
+dpp.efi.0;Banco Austral Horizonte;Índice de eficiencia;2026 vs 2025;-3.299999999999997;pp;−3,3 pp;efi.0.26 - efi.0.25
+adpp.efi.0;Banco Austral Horizonte;Índice de eficiencia;2026 vs 2025;3.299999999999997;pp;3,3 pp;|dpp.efi.0|
+dpp.efi.1;Banco Ficticio Litoral;Índice de eficiencia;2026 vs 2025;-0.5;pp;−0,5 pp;efi.1.26 - efi.1.25
+adpp.efi.1;Banco Ficticio Litoral;Índice de eficiencia;2026 vs 2025;0.5;pp;0,5 pp;|dpp.efi.1|
+dpp.efi.2;Banco Ficticio Pradera;Índice de eficiencia;2026 vs 2025;-1.2000000000000028;pp;−1,2 pp;efi.2.26 - efi.2.25
+adpp.efi.2;Banco Ficticio Pradera;Índice de eficiencia;2026 vs 2025;1.2000000000000028;pp;1,2 pp;|dpp.efi.2|
+dpp.efi.3;Banco Ficticio Meseta;Índice de eficiencia;2026 vs 2025;0.3999999999999986;pp;+0,4 pp;efi.3.26 - efi.3.25
+adpp.efi.3;Banco Ficticio Meseta;Índice de eficiencia;2026 vs 2025;0.3999999999999986;pp;0,4 pp;|dpp.efi.3|
+dpp.efi.4;Banco Ficticio Canal;Índice de eficiencia;2026 vs 2025;-1.6999999999999957;pp;−1,7 pp;efi.4.26 - efi.4.25
+adpp.efi.4;Banco Ficticio Canal;Índice de eficiencia;2026 vs 2025;1.6999999999999957;pp;1,7 pp;|dpp.efi.4|
+dpp.efi.5;Banco Ficticio Boreal;Índice de eficiencia;2026 vs 2025;-0.5999999999999943;pp;−0,6 pp;efi.5.26 - efi.5.25
+adpp.efi.5;Banco Ficticio Boreal;Índice de eficiencia;2026 vs 2025;0.5999999999999943;pp;0,6 pp;|dpp.efi.5|
+pos.tpo.0.25;Banco Austral Horizonte;Tiempo de aprobación de un crédito de consumo;2025;3;puesto;3.º;orden de los seis valores (menor es mejor)
+pos.tpo.1.25;Banco Ficticio Litoral;Tiempo de aprobación de un crédito de consumo;2025;1;puesto;1.º;orden de los seis valores (menor es mejor)
+pos.tpo.2.25;Banco Ficticio Pradera;Tiempo de aprobación de un crédito de consumo;2025;4;puesto;4.º;orden de los seis valores (menor es mejor)
+pos.tpo.3.25;Banco Ficticio Meseta;Tiempo de aprobación de un crédito de consumo;2025;2;puesto;2.º;orden de los seis valores (menor es mejor)
+pos.tpo.4.25;Banco Ficticio Canal;Tiempo de aprobación de un crédito de consumo;2025;5;puesto;5.º;orden de los seis valores (menor es mejor)
+pos.tpo.5.25;Banco Ficticio Boreal;Tiempo de aprobación de un crédito de consumo;2025;6;puesto;6.º;orden de los seis valores (menor es mejor)
+med.tpo.25;Mediana de las seis;Tiempo de aprobación de un crédito de consumo;2025;38.0;horas;38;mediana de las seis entidades
+pos.tpo.0.26;Banco Austral Horizonte;Tiempo de aprobación de un crédito de consumo;2026;1;puesto;1.º;orden de los seis valores (menor es mejor)
+pos.tpo.1.26;Banco Ficticio Litoral;Tiempo de aprobación de un crédito de consumo;2026;2;puesto;2.º;orden de los seis valores (menor es mejor)
+pos.tpo.2.26;Banco Ficticio Pradera;Tiempo de aprobación de un crédito de consumo;2026;4;puesto;4.º;orden de los seis valores (menor es mejor)
+pos.tpo.3.26;Banco Ficticio Meseta;Tiempo de aprobación de un crédito de consumo;2026;3;puesto;3.º;orden de los seis valores (menor es mejor)
+pos.tpo.4.26;Banco Ficticio Canal;Tiempo de aprobación de un crédito de consumo;2026;6;puesto;6.º;orden de los seis valores (menor es mejor)
+pos.tpo.5.26;Banco Ficticio Boreal;Tiempo de aprobación de un crédito de consumo;2026;5;puesto;5.º;orden de los seis valores (menor es mejor)
+med.tpo.26;Mediana de las seis;Tiempo de aprobación de un crédito de consumo;2026;33.0;horas;33;mediana de las seis entidades
+d.tpo.0;Banco Austral Horizonte;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;-12.0;horas;−12;tpo.0.26 - tpo.0.25
+ad.tpo.0;Banco Austral Horizonte;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;12.0;horas;12;|d.tpo.0|
+p.tpo.0;Banco Austral Horizonte;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;-40.0;%;−40,0 %;tpo.0.26 / tpo.0.25 - 1
+ap.tpo.0;Banco Austral Horizonte;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;40.0;%;40,0 %;|p.tpo.0|
+d.tpo.1;Banco Ficticio Litoral;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;-3.0;horas;−3;tpo.1.26 - tpo.1.25
+ad.tpo.1;Banco Ficticio Litoral;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;3.0;horas;3;|d.tpo.1|
+p.tpo.1;Banco Ficticio Litoral;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;-12.5;%;−12,5 %;tpo.1.26 / tpo.1.25 - 1
+ap.tpo.1;Banco Ficticio Litoral;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;12.5;%;12,5 %;|p.tpo.1|
+d.tpo.2;Banco Ficticio Pradera;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;-7.0;horas;−7;tpo.2.26 - tpo.2.25
+ad.tpo.2;Banco Ficticio Pradera;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;7.0;horas;7;|d.tpo.2|
+p.tpo.2;Banco Ficticio Pradera;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;-15.217391304347828;%;−15,2 %;tpo.2.26 / tpo.2.25 - 1
+ap.tpo.2;Banco Ficticio Pradera;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;15.217391304347828;%;15,2 %;|p.tpo.2|
+d.tpo.3;Banco Ficticio Meseta;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;-2.0;horas;−2;tpo.3.26 - tpo.3.25
+ad.tpo.3;Banco Ficticio Meseta;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;2.0;horas;2;|d.tpo.3|
+p.tpo.3;Banco Ficticio Meseta;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;-6.896551724137934;%;−6,9 %;tpo.3.26 / tpo.3.25 - 1
+ap.tpo.3;Banco Ficticio Meseta;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;6.896551724137934;%;6,9 %;|p.tpo.3|
+d.tpo.4;Banco Ficticio Canal;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;-7.0;horas;−7;tpo.4.26 - tpo.4.25
+ad.tpo.4;Banco Ficticio Canal;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;7.0;horas;7;|d.tpo.4|
+p.tpo.4;Banco Ficticio Canal;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;-13.461538461538458;%;−13,5 %;tpo.4.26 / tpo.4.25 - 1
+ap.tpo.4;Banco Ficticio Canal;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;13.461538461538458;%;13,5 %;|p.tpo.4|
+d.tpo.5;Banco Ficticio Boreal;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;-13.0;horas;−13;tpo.5.26 - tpo.5.25
+ad.tpo.5;Banco Ficticio Boreal;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;13.0;horas;13;|d.tpo.5|
+p.tpo.5;Banco Ficticio Boreal;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;-22.807017543859654;%;−22,8 %;tpo.5.26 / tpo.5.25 - 1
+ap.tpo.5;Banco Ficticio Boreal;Tiempo de aprobación de un crédito de consumo;2026 vs 2025;22.807017543859654;%;22,8 %;|p.tpo.5|
+pos.roe.0.25;Banco Austral Horizonte;ROE;2025;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.roe.1.25;Banco Ficticio Litoral;ROE;2025;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.roe.2.25;Banco Ficticio Pradera;ROE;2025;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+pos.roe.3.25;Banco Ficticio Meseta;ROE;2025;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.roe.4.25;Banco Ficticio Canal;ROE;2025;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.roe.5.25;Banco Ficticio Boreal;ROE;2025;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+med.roe.25;Mediana de las seis;ROE;2025;11.4;%;11,4;mediana de las seis entidades
+pos.roe.0.26;Banco Austral Horizonte;ROE;2026;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.roe.1.26;Banco Ficticio Litoral;ROE;2026;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.roe.2.26;Banco Ficticio Pradera;ROE;2026;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+pos.roe.3.26;Banco Ficticio Meseta;ROE;2026;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.roe.4.26;Banco Ficticio Canal;ROE;2026;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.roe.5.26;Banco Ficticio Boreal;ROE;2026;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+med.roe.26;Mediana de las seis;ROE;2026;11.649999999999999;%;11,6;mediana de las seis entidades
+dpp.roe.0;Banco Austral Horizonte;ROE;2026 vs 2025;1.4000000000000004;pp;+1,4 pp;roe.0.26 - roe.0.25
+adpp.roe.0;Banco Austral Horizonte;ROE;2026 vs 2025;1.4000000000000004;pp;1,4 pp;|dpp.roe.0|
+dpp.roe.1;Banco Ficticio Litoral;ROE;2026 vs 2025;0.1999999999999993;pp;+0,2 pp;roe.1.26 - roe.1.25
+adpp.roe.1;Banco Ficticio Litoral;ROE;2026 vs 2025;0.1999999999999993;pp;0,2 pp;|dpp.roe.1|
+dpp.roe.2;Banco Ficticio Pradera;ROE;2026 vs 2025;0.29999999999999893;pp;+0,3 pp;roe.2.26 - roe.2.25
+adpp.roe.2;Banco Ficticio Pradera;ROE;2026 vs 2025;0.29999999999999893;pp;0,3 pp;|dpp.roe.2|
+dpp.roe.3;Banco Ficticio Meseta;ROE;2026 vs 2025;0.1999999999999993;pp;+0,2 pp;roe.3.26 - roe.3.25
+adpp.roe.3;Banco Ficticio Meseta;ROE;2026 vs 2025;0.1999999999999993;pp;0,2 pp;|dpp.roe.3|
+dpp.roe.4;Banco Ficticio Canal;ROE;2026 vs 2025;0.5999999999999996;pp;+0,6 pp;roe.4.26 - roe.4.25
+adpp.roe.4;Banco Ficticio Canal;ROE;2026 vs 2025;0.5999999999999996;pp;0,6 pp;|dpp.roe.4|
+dpp.roe.5;Banco Ficticio Boreal;ROE;2026 vs 2025;0.40000000000000036;pp;+0,4 pp;roe.5.26 - roe.5.25
+adpp.roe.5;Banco Ficticio Boreal;ROE;2026 vs 2025;0.40000000000000036;pp;0,4 pp;|dpp.roe.5|
+pos.mor.0.25;Banco Austral Horizonte;Morosidad de 90 días o más;2025;3;puesto;3.º;orden de los seis valores (menor es mejor)
+pos.mor.1.25;Banco Ficticio Litoral;Morosidad de 90 días o más;2025;1;puesto;1.º;orden de los seis valores (menor es mejor)
+pos.mor.2.25;Banco Ficticio Pradera;Morosidad de 90 días o más;2025;4;puesto;4.º;orden de los seis valores (menor es mejor)
+pos.mor.3.25;Banco Ficticio Meseta;Morosidad de 90 días o más;2025;2;puesto;2.º;orden de los seis valores (menor es mejor)
+pos.mor.4.25;Banco Ficticio Canal;Morosidad de 90 días o más;2025;5;puesto;5.º;orden de los seis valores (menor es mejor)
+pos.mor.5.25;Banco Ficticio Boreal;Morosidad de 90 días o más;2025;6;puesto;6.º;orden de los seis valores (menor es mejor)
+med.mor.25;Mediana de las seis;Morosidad de 90 días o más;2025;2.51;%;2,51;mediana de las seis entidades
+pos.mor.0.26;Banco Austral Horizonte;Morosidad de 90 días o más;2026;2;puesto;2.º;orden de los seis valores (menor es mejor)
+pos.mor.1.26;Banco Ficticio Litoral;Morosidad de 90 días o más;2026;1;puesto;1.º;orden de los seis valores (menor es mejor)
+pos.mor.2.26;Banco Ficticio Pradera;Morosidad de 90 días o más;2026;4;puesto;4.º;orden de los seis valores (menor es mejor)
+pos.mor.3.26;Banco Ficticio Meseta;Morosidad de 90 días o más;2026;3;puesto;3.º;orden de los seis valores (menor es mejor)
+pos.mor.4.26;Banco Ficticio Canal;Morosidad de 90 días o más;2026;5;puesto;5.º;orden de los seis valores (menor es mejor)
+pos.mor.5.26;Banco Ficticio Boreal;Morosidad de 90 días o más;2026;6;puesto;6.º;orden de los seis valores (menor es mejor)
+med.mor.26;Mediana de las seis;Morosidad de 90 días o más;2026;2.4699999999999998;%;2,47;mediana de las seis entidades
+dpp.mor.0;Banco Austral Horizonte;Morosidad de 90 días o más;2026 vs 2025;-0.18999999999999995;pp;−0,19 pp;mor.0.26 - mor.0.25
+adpp.mor.0;Banco Austral Horizonte;Morosidad de 90 días o más;2026 vs 2025;0.18999999999999995;pp;0,19 pp;|dpp.mor.0|
+dpp.mor.1;Banco Ficticio Litoral;Morosidad de 90 días o más;2026 vs 2025;0.020000000000000018;pp;+0,02 pp;mor.1.26 - mor.1.25
+adpp.mor.1;Banco Ficticio Litoral;Morosidad de 90 días o más;2026 vs 2025;0.020000000000000018;pp;0,02 pp;|dpp.mor.1|
+dpp.mor.2;Banco Ficticio Pradera;Morosidad de 90 días o más;2026 vs 2025;0.06999999999999984;pp;+0,07 pp;mor.2.26 - mor.2.25
+adpp.mor.2;Banco Ficticio Pradera;Morosidad de 90 días o más;2026 vs 2025;0.06999999999999984;pp;0,07 pp;|dpp.mor.2|
+dpp.mor.3;Banco Ficticio Meseta;Morosidad de 90 días o más;2026 vs 2025;0.06000000000000005;pp;+0,06 pp;mor.3.26 - mor.3.25
+adpp.mor.3;Banco Ficticio Meseta;Morosidad de 90 días o más;2026 vs 2025;0.06000000000000005;pp;0,06 pp;|dpp.mor.3|
+dpp.mor.4;Banco Ficticio Canal;Morosidad de 90 días o más;2026 vs 2025;-0.14000000000000012;pp;−0,14 pp;mor.4.26 - mor.4.25
+adpp.mor.4;Banco Ficticio Canal;Morosidad de 90 días o más;2026 vs 2025;0.14000000000000012;pp;0,14 pp;|dpp.mor.4|
+dpp.mor.5;Banco Ficticio Boreal;Morosidad de 90 días o más;2026 vs 2025;0.050000000000000266;pp;+0,05 pp;mor.5.26 - mor.5.25
+adpp.mor.5;Banco Ficticio Boreal;Morosidad de 90 días o más;2026 vs 2025;0.050000000000000266;pp;0,05 pp;|dpp.mor.5|
+pos.cet.0.25;Banco Austral Horizonte;Capital CET1;2025;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.cet.1.25;Banco Ficticio Litoral;Capital CET1;2025;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.cet.2.25;Banco Ficticio Pradera;Capital CET1;2025;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.cet.3.25;Banco Ficticio Meseta;Capital CET1;2025;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.cet.4.25;Banco Ficticio Canal;Capital CET1;2025;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+pos.cet.5.25;Banco Ficticio Boreal;Capital CET1;2025;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+med.cet.25;Mediana de las seis;Capital CET1;2025;11.0;%;11,0;mediana de las seis entidades
+pos.cet.0.26;Banco Austral Horizonte;Capital CET1;2026;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.cet.1.26;Banco Ficticio Litoral;Capital CET1;2026;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.cet.2.26;Banco Ficticio Pradera;Capital CET1;2026;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.cet.3.26;Banco Ficticio Meseta;Capital CET1;2026;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.cet.4.26;Banco Ficticio Canal;Capital CET1;2026;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+pos.cet.5.26;Banco Ficticio Boreal;Capital CET1;2026;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+med.cet.26;Mediana de las seis;Capital CET1;2026;11.3;%;11,3;mediana de las seis entidades
+dpp.cet.0;Banco Austral Horizonte;Capital CET1;2026 vs 2025;0.5999999999999996;pp;+0,6 pp;cet.0.26 - cet.0.25
+adpp.cet.0;Banco Austral Horizonte;Capital CET1;2026 vs 2025;0.5999999999999996;pp;0,6 pp;|dpp.cet.0|
+dpp.cet.1;Banco Ficticio Litoral;Capital CET1;2026 vs 2025;0.3000000000000007;pp;+0,3 pp;cet.1.26 - cet.1.25
+adpp.cet.1;Banco Ficticio Litoral;Capital CET1;2026 vs 2025;0.3000000000000007;pp;0,3 pp;|dpp.cet.1|
+dpp.cet.2;Banco Ficticio Pradera;Capital CET1;2026 vs 2025;0.3000000000000007;pp;+0,3 pp;cet.2.26 - cet.2.25
+adpp.cet.2;Banco Ficticio Pradera;Capital CET1;2026 vs 2025;0.3000000000000007;pp;0,3 pp;|dpp.cet.2|
+dpp.cet.3;Banco Ficticio Meseta;Capital CET1;2026 vs 2025;-0.20000000000000107;pp;−0,2 pp;cet.3.26 - cet.3.25
+adpp.cet.3;Banco Ficticio Meseta;Capital CET1;2026 vs 2025;0.20000000000000107;pp;0,2 pp;|dpp.cet.3|
+dpp.cet.4;Banco Ficticio Canal;Capital CET1;2026 vs 2025;0.3000000000000007;pp;+0,3 pp;cet.4.26 - cet.4.25
+adpp.cet.4;Banco Ficticio Canal;Capital CET1;2026 vs 2025;0.3000000000000007;pp;0,3 pp;|dpp.cet.4|
+dpp.cet.5;Banco Ficticio Boreal;Capital CET1;2026 vs 2025;0.5999999999999996;pp;+0,6 pp;cet.5.26 - cet.5.25
+adpp.cet.5;Banco Ficticio Boreal;Capital CET1;2026 vs 2025;0.5999999999999996;pp;0,6 pp;|dpp.cet.5|
+pos.col.0.25;Banco Austral Horizonte;Colocaciones totales;2025;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.col.1.25;Banco Ficticio Litoral;Colocaciones totales;2025;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.col.2.25;Banco Ficticio Pradera;Colocaciones totales;2025;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+pos.col.3.25;Banco Ficticio Meseta;Colocaciones totales;2025;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.col.4.25;Banco Ficticio Canal;Colocaciones totales;2025;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.col.5.25;Banco Ficticio Boreal;Colocaciones totales;2025;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+med.col.25;Mediana de las seis;Colocaciones totales;2025;11965.55;MUSD;11.965,5;mediana de las seis entidades
+pos.col.0.26;Banco Austral Horizonte;Colocaciones totales;2026;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.col.1.26;Banco Ficticio Litoral;Colocaciones totales;2026;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.col.2.26;Banco Ficticio Pradera;Colocaciones totales;2026;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+pos.col.3.26;Banco Ficticio Meseta;Colocaciones totales;2026;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.col.4.26;Banco Ficticio Canal;Colocaciones totales;2026;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.col.5.26;Banco Ficticio Boreal;Colocaciones totales;2026;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+med.col.26;Mediana de las seis;Colocaciones totales;2026;12660.95;MUSD;12.661,0;mediana de las seis entidades
+d.col.0;Banco Austral Horizonte;Colocaciones totales;2026 vs 2025;1177.5;MUSD;+1.177,5;col.0.26 - col.0.25
+ad.col.0;Banco Austral Horizonte;Colocaciones totales;2026 vs 2025;1177.5;MUSD;1.177,5;|d.col.0|
+p.col.0;Banco Austral Horizonte;Colocaciones totales;2026 vs 2025;8.286126455789722;%;+8,3 %;col.0.26 / col.0.25 - 1
+ap.col.0;Banco Austral Horizonte;Colocaciones totales;2026 vs 2025;8.286126455789722;%;8,3 %;|p.col.0|
+d.col.1;Banco Ficticio Litoral;Colocaciones totales;2026 vs 2025;948.4000000000015;MUSD;+948,4;col.1.26 - col.1.25
+ad.col.1;Banco Ficticio Litoral;Colocaciones totales;2026 vs 2025;948.4000000000015;MUSD;948,4;|d.col.1|
+p.col.1;Banco Ficticio Litoral;Colocaciones totales;2026 vs 2025;3.8083765008231962;%;+3,8 %;col.1.26 / col.1.25 - 1
+ap.col.1;Banco Ficticio Litoral;Colocaciones totales;2026 vs 2025;3.8083765008231962;%;3,8 %;|p.col.1|
+d.col.2;Banco Ficticio Pradera;Colocaciones totales;2026 vs 2025;213.29999999999927;MUSD;+213,3;col.2.26 - col.2.25
+ad.col.2;Banco Ficticio Pradera;Colocaciones totales;2026 vs 2025;213.29999999999927;MUSD;213,3;|d.col.2|
+p.col.2;Banco Ficticio Pradera;Colocaciones totales;2026 vs 2025;2.1943089932720206;%;+2,2 %;col.2.26 / col.2.25 - 1
+ap.col.2;Banco Ficticio Pradera;Colocaciones totales;2026 vs 2025;2.1943089932720206;%;2,2 %;|p.col.2|
+d.col.3;Banco Ficticio Meseta;Colocaciones totales;2026 vs 2025;8.0;MUSD;+8,0;col.3.26 - col.3.25
+ad.col.3;Banco Ficticio Meseta;Colocaciones totales;2026 vs 2025;8.0;MUSD;8,0;|d.col.3|
+p.col.3;Banco Ficticio Meseta;Colocaciones totales;2026 vs 2025;0.04874808816091036;%;+0,0 %;col.3.26 / col.3.25 - 1
+ap.col.3;Banco Ficticio Meseta;Colocaciones totales;2026 vs 2025;0.04874808816091036;%;0,0 %;|p.col.3|
+d.col.4;Banco Ficticio Canal;Colocaciones totales;2026 vs 2025;387.8000000000002;MUSD;+387,8;col.4.26 - col.4.25
+ad.col.4;Banco Ficticio Canal;Colocaciones totales;2026 vs 2025;387.8000000000002;MUSD;387,8;|d.col.4|
+p.col.4;Banco Ficticio Canal;Colocaciones totales;2026 vs 2025;5.095792489027895;%;+5,1 %;col.4.26 / col.4.25 - 1
+ap.col.4;Banco Ficticio Canal;Colocaciones totales;2026 vs 2025;5.095792489027895;%;5,1 %;|p.col.4|
+d.col.5;Banco Ficticio Boreal;Colocaciones totales;2026 vs 2025;288.59999999999945;MUSD;+288,6;col.5.26 - col.5.25
+ad.col.5;Banco Ficticio Boreal;Colocaciones totales;2026 vs 2025;288.59999999999945;MUSD;288,6;|d.col.5|
+p.col.5;Banco Ficticio Boreal;Colocaciones totales;2026 vs 2025;4.115331964407942;%;+4,1 %;col.5.26 / col.5.25 - 1
+ap.col.5;Banco Ficticio Boreal;Colocaciones totales;2026 vs 2025;4.115331964407942;%;4,1 %;|p.col.5|
+pos.dep.0.25;Banco Austral Horizonte;Depósitos totales;2025;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.dep.1.25;Banco Ficticio Litoral;Depósitos totales;2025;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.dep.2.25;Banco Ficticio Pradera;Depósitos totales;2025;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+pos.dep.3.25;Banco Ficticio Meseta;Depósitos totales;2025;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.dep.4.25;Banco Ficticio Canal;Depósitos totales;2025;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.dep.5.25;Banco Ficticio Boreal;Depósitos totales;2025;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+med.dep.25;Mediana de las seis;Depósitos totales;2025;10215.65;MUSD;10.215,6;mediana de las seis entidades
+pos.dep.0.26;Banco Austral Horizonte;Depósitos totales;2026;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.dep.1.26;Banco Ficticio Litoral;Depósitos totales;2026;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.dep.2.26;Banco Ficticio Pradera;Depósitos totales;2026;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+pos.dep.3.26;Banco Ficticio Meseta;Depósitos totales;2026;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.dep.4.26;Banco Ficticio Canal;Depósitos totales;2026;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.dep.5.26;Banco Ficticio Boreal;Depósitos totales;2026;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+med.dep.26;Mediana de las seis;Depósitos totales;2026;10617.5;MUSD;10.617,5;mediana de las seis entidades
+d.dep.0;Banco Austral Horizonte;Depósitos totales;2026 vs 2025;960.4000000000015;MUSD;+960,4;dep.0.26 - dep.0.25
+ad.dep.0;Banco Austral Horizonte;Depósitos totales;2026 vs 2025;960.4000000000015;MUSD;960,4;|d.dep.0|
+p.dep.0;Banco Austral Horizonte;Depósitos totales;2026 vs 2025;7.989817225859608;%;+8,0 %;dep.0.26 / dep.0.25 - 1
+ap.dep.0;Banco Austral Horizonte;Depósitos totales;2026 vs 2025;7.989817225859608;%;8,0 %;|p.dep.0|
+d.dep.1;Banco Ficticio Litoral;Depósitos totales;2026 vs 2025;640.5;MUSD;+640,5;dep.1.26 - dep.1.25
+ad.dep.1;Banco Ficticio Litoral;Depósitos totales;2026 vs 2025;640.5;MUSD;640,5;|d.dep.1|
+p.dep.1;Banco Ficticio Litoral;Depósitos totales;2026 vs 2025;3.2912485162404304;%;+3,3 %;dep.1.26 / dep.1.25 - 1
+ap.dep.1;Banco Ficticio Litoral;Depósitos totales;2026 vs 2025;3.2912485162404304;%;3,3 %;|p.dep.1|
+d.dep.2;Banco Ficticio Pradera;Depósitos totales;2026 vs 2025;-156.70000000000073;MUSD;−156,7;dep.2.26 - dep.2.25
+ad.dep.2;Banco Ficticio Pradera;Depósitos totales;2026 vs 2025;156.70000000000073;MUSD;156,7;|d.dep.2|
+p.dep.2;Banco Ficticio Pradera;Depósitos totales;2026 vs 2025;-1.8630364998216686;%;−1,9 %;dep.2.26 / dep.2.25 - 1
+ap.dep.2;Banco Ficticio Pradera;Depósitos totales;2026 vs 2025;1.8630364998216686;%;1,9 %;|p.dep.2|
+d.dep.3;Banco Ficticio Meseta;Depósitos totales;2026 vs 2025;40.5;MUSD;+40,5;dep.3.26 - dep.3.25
+ad.dep.3;Banco Ficticio Meseta;Depósitos totales;2026 vs 2025;40.5;MUSD;40,5;|d.dep.3|
+p.dep.3;Banco Ficticio Meseta;Depósitos totales;2026 vs 2025;0.2896995708154604;%;+0,3 %;dep.3.26 / dep.3.25 - 1
+ap.dep.3;Banco Ficticio Meseta;Depósitos totales;2026 vs 2025;0.2896995708154604;%;0,3 %;|p.dep.3|
+d.dep.4;Banco Ficticio Canal;Depósitos totales;2026 vs 2025;230.5;MUSD;+230,5;dep.4.26 - dep.4.25
+ad.dep.4;Banco Ficticio Canal;Depósitos totales;2026 vs 2025;230.5;MUSD;230,5;|d.dep.4|
+p.dep.4;Banco Ficticio Canal;Depósitos totales;2026 vs 2025;3.913146815156865;%;+3,9 %;dep.4.26 / dep.4.25 - 1
+ap.dep.4;Banco Ficticio Canal;Depósitos totales;2026 vs 2025;3.913146815156865;%;3,9 %;|p.dep.4|
+d.dep.5;Banco Ficticio Boreal;Depósitos totales;2026 vs 2025;88.0;MUSD;+88,0;dep.5.26 - dep.5.25
+ad.dep.5;Banco Ficticio Boreal;Depósitos totales;2026 vs 2025;88.0;MUSD;88,0;|d.dep.5|
+p.dep.5;Banco Ficticio Boreal;Depósitos totales;2026 vs 2025;1.570867547304533;%;+1,6 %;dep.5.26 / dep.5.25 - 1
+ap.dep.5;Banco Ficticio Boreal;Depósitos totales;2026 vs 2025;1.570867547304533;%;1,6 %;|p.dep.5|
+pos.cli.0.25;Banco Austral Horizonte;Clientes activos;2025;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.cli.1.25;Banco Ficticio Litoral;Clientes activos;2025;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.cli.2.25;Banco Ficticio Pradera;Clientes activos;2025;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+pos.cli.3.25;Banco Ficticio Meseta;Clientes activos;2025;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.cli.4.25;Banco Ficticio Canal;Clientes activos;2025;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.cli.5.25;Banco Ficticio Boreal;Clientes activos;2025;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+med.cli.25;Mediana de las seis;Clientes activos;2025;972.5;miles;972;mediana de las seis entidades
+pos.cli.0.26;Banco Austral Horizonte;Clientes activos;2026;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.cli.1.26;Banco Ficticio Litoral;Clientes activos;2026;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.cli.2.26;Banco Ficticio Pradera;Clientes activos;2026;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+pos.cli.3.26;Banco Ficticio Meseta;Clientes activos;2026;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.cli.4.26;Banco Ficticio Canal;Clientes activos;2026;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.cli.5.26;Banco Ficticio Boreal;Clientes activos;2026;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+med.cli.26;Mediana de las seis;Clientes activos;2026;1083.5;miles;1.084;mediana de las seis entidades
+d.cli.0;Banco Austral Horizonte;Clientes activos;2026 vs 2025;151.0;miles;+151;cli.0.26 - cli.0.25
+ad.cli.0;Banco Austral Horizonte;Clientes activos;2026 vs 2025;151.0;miles;151;|d.cli.0|
+p.cli.0;Banco Austral Horizonte;Clientes activos;2026 vs 2025;12.541528239202648;%;+12,5 %;cli.0.26 / cli.0.25 - 1
+ap.cli.0;Banco Austral Horizonte;Clientes activos;2026 vs 2025;12.541528239202648;%;12,5 %;|p.cli.0|
+d.cli.1;Banco Ficticio Litoral;Clientes activos;2026 vs 2025;-61.0;miles;−61;cli.1.26 - cli.1.25
+ad.cli.1;Banco Ficticio Litoral;Clientes activos;2026 vs 2025;61.0;miles;61;|d.cli.1|
+p.cli.1;Banco Ficticio Litoral;Clientes activos;2026 vs 2025;-2.901998097050429;%;−2,9 %;cli.1.26 / cli.1.25 - 1
+ap.cli.1;Banco Ficticio Litoral;Clientes activos;2026 vs 2025;2.901998097050429;%;2,9 %;|p.cli.1|
+d.cli.2;Banco Ficticio Pradera;Clientes activos;2026 vs 2025;71.0;miles;+71;cli.2.26 - cli.2.25
+ad.cli.2;Banco Ficticio Pradera;Clientes activos;2026 vs 2025;71.0;miles;71;|d.cli.2|
+p.cli.2;Banco Ficticio Pradera;Clientes activos;2026 vs 2025;9.581646423751678;%;+9,6 %;cli.2.26 / cli.2.25 - 1
+ap.cli.2;Banco Ficticio Pradera;Clientes activos;2026 vs 2025;9.581646423751678;%;9,6 %;|p.cli.2|
+d.cli.3;Banco Ficticio Meseta;Clientes activos;2026 vs 2025;26.0;miles;+26;cli.3.26 - cli.3.25
+ad.cli.3;Banco Ficticio Meseta;Clientes activos;2026 vs 2025;26.0;miles;26;|d.cli.3|
+p.cli.3;Banco Ficticio Meseta;Clientes activos;2026 vs 2025;1.854493580599148;%;+1,9 %;cli.3.26 / cli.3.25 - 1
+ap.cli.3;Banco Ficticio Meseta;Clientes activos;2026 vs 2025;1.854493580599148;%;1,9 %;|p.cli.3|
+d.cli.4;Banco Ficticio Canal;Clientes activos;2026 vs 2025;13.0;miles;+13;cli.4.26 - cli.4.25
+ad.cli.4;Banco Ficticio Canal;Clientes activos;2026 vs 2025;13.0;miles;13;|d.cli.4|
+p.cli.4;Banco Ficticio Canal;Clientes activos;2026 vs 2025;2.2108843537415046;%;+2,2 %;cli.4.26 / cli.4.25 - 1
+ap.cli.4;Banco Ficticio Canal;Clientes activos;2026 vs 2025;2.2108843537415046;%;2,2 %;|p.cli.4|
+d.cli.5;Banco Ficticio Boreal;Clientes activos;2026 vs 2025;24.0;miles;+24;cli.5.26 - cli.5.25
+ad.cli.5;Banco Ficticio Boreal;Clientes activos;2026 vs 2025;24.0;miles;24;|d.cli.5|
+p.cli.5;Banco Ficticio Boreal;Clientes activos;2026 vs 2025;5.568445475638062;%;+5,6 %;cli.5.26 / cli.5.25 - 1
+ap.cli.5;Banco Ficticio Boreal;Clientes activos;2026 vs 2025;5.568445475638062;%;5,6 %;|p.cli.5|
+pos.dig.0.25;Banco Austral Horizonte;Clientes que usan canales digitales;2025;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.dig.1.25;Banco Ficticio Litoral;Clientes que usan canales digitales;2025;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.dig.2.25;Banco Ficticio Pradera;Clientes que usan canales digitales;2025;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+pos.dig.3.25;Banco Ficticio Meseta;Clientes que usan canales digitales;2025;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.dig.4.25;Banco Ficticio Canal;Clientes que usan canales digitales;2025;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.dig.5.25;Banco Ficticio Boreal;Clientes que usan canales digitales;2025;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+med.dig.25;Mediana de las seis;Clientes que usan canales digitales;2025;54.75;%;54,8;mediana de las seis entidades
+pos.dig.0.26;Banco Austral Horizonte;Clientes que usan canales digitales;2026;2;puesto;2.º;orden de los seis valores (mayor es mejor)
+pos.dig.1.26;Banco Ficticio Litoral;Clientes que usan canales digitales;2026;1;puesto;1.º;orden de los seis valores (mayor es mejor)
+pos.dig.2.26;Banco Ficticio Pradera;Clientes que usan canales digitales;2026;4;puesto;4.º;orden de los seis valores (mayor es mejor)
+pos.dig.3.26;Banco Ficticio Meseta;Clientes que usan canales digitales;2026;3;puesto;3.º;orden de los seis valores (mayor es mejor)
+pos.dig.4.26;Banco Ficticio Canal;Clientes que usan canales digitales;2026;5;puesto;5.º;orden de los seis valores (mayor es mejor)
+pos.dig.5.26;Banco Ficticio Boreal;Clientes que usan canales digitales;2026;6;puesto;6.º;orden de los seis valores (mayor es mejor)
+med.dig.26;Mediana de las seis;Clientes que usan canales digitales;2026;62.3;%;62,3;mediana de las seis entidades
+dpp.dig.0;Banco Austral Horizonte;Clientes que usan canales digitales;2026 vs 2025;8.399999999999999;pp;+8,4 pp;dig.0.26 - dig.0.25
+adpp.dig.0;Banco Austral Horizonte;Clientes que usan canales digitales;2026 vs 2025;8.399999999999999;pp;8,4 pp;|dpp.dig.0|
+dpp.dig.1;Banco Ficticio Litoral;Clientes que usan canales digitales;2026 vs 2025;1.1999999999999886;pp;+1,2 pp;dig.1.26 - dig.1.25
+adpp.dig.1;Banco Ficticio Litoral;Clientes que usan canales digitales;2026 vs 2025;1.1999999999999886;pp;1,2 pp;|dpp.dig.1|
+dpp.dig.2;Banco Ficticio Pradera;Clientes que usan canales digitales;2026 vs 2025;17.5;pp;+17,5 pp;dig.2.26 - dig.2.25
+adpp.dig.2;Banco Ficticio Pradera;Clientes que usan canales digitales;2026 vs 2025;17.5;pp;17,5 pp;|dpp.dig.2|
+dpp.dig.3;Banco Ficticio Meseta;Clientes que usan canales digitales;2026 vs 2025;2.0;pp;+2,0 pp;dig.3.26 - dig.3.25
+adpp.dig.3;Banco Ficticio Meseta;Clientes que usan canales digitales;2026 vs 2025;2.0;pp;2,0 pp;|dpp.dig.3|
+dpp.dig.4;Banco Ficticio Canal;Clientes que usan canales digitales;2026 vs 2025;4.700000000000003;pp;+4,7 pp;dig.4.26 - dig.4.25
+adpp.dig.4;Banco Ficticio Canal;Clientes que usan canales digitales;2026 vs 2025;4.700000000000003;pp;4,7 pp;|dpp.dig.4|
+dpp.dig.5;Banco Ficticio Boreal;Clientes que usan canales digitales;2026 vs 2025;1.8999999999999986;pp;+1,9 pp;dig.5.26 - dig.5.25
+adpp.dig.5;Banco Ficticio Boreal;Clientes que usan canales digitales;2026 vs 2025;1.8999999999999986;pp;1,9 pp;|dpp.dig.5|
+ixc.0.25;Banco Austral Horizonte;Ingreso operativo por cliente activo;2025;591.6943521594684;USD;592;1000 * ing.0.25 / cli.0.25
+cd.0.25;Banco Austral Horizonte;Colocaciones sobre depósitos;2025;118.22084307380017;%;118,2 %;col.0.25 / dep.0.25
+sh.col.0.25;Banco Austral Horizonte;Peso en col del grupo de seis;2025;17.792482596283868;%;17,8 %;col.0.25 / suma de las seis
+sh.dep.0.25;Banco Austral Horizonte;Peso en dep del grupo de seis;2025;18.389673889762623;%;18,4 %;dep.0.25 / suma de las seis
+ixc.1.25;Banco Ficticio Litoral;Ingreso operativo por cliente activo;2025;565.651760228354;USD;566;1000 * ing.1.25 / cli.1.25
+cd.1.25;Banco Ficticio Litoral;Colocaciones sobre depósitos;2025;127.96559219349766;%;128,0 %;col.1.25 / dep.1.25
+sh.col.1.25;Banco Ficticio Litoral;Peso en col del grupo de seis;2025;31.18019732558722;%;31,2 %;col.1.25 / suma de las seis
+sh.dep.1.25;Banco Ficticio Litoral;Peso en dep del grupo de seis;2025;29.77262852561945;%;29,8 %;dep.1.25 / suma de las seis
+ixc.2.25;Banco Ficticio Pradera;Ingreso operativo por cliente activo;2025;789.3387314439946;USD;789;1000 * ing.2.25 / cli.2.25
+cd.2.25;Banco Ficticio Pradera;Colocaciones sobre depósitos;2025;115.57008679110689;%;115,6 %;col.2.25 / dep.2.25
+sh.col.2.25;Banco Ficticio Pradera;Peso en col del grupo de seis;2025;12.170831872589773;%;12,2 %;col.2.25 / suma de las seis
+sh.dep.2.25;Banco Ficticio Pradera;Peso en dep del grupo de seis;2025;12.867860792725091;%;12,9 %;dep.2.25 / suma de las seis
+ixc.3.25;Banco Ficticio Meseta;Ingreso operativo por cliente activo;2025;603.8516405135521;USD;604;1000 * ing.3.25 / cli.3.25
+cd.3.25;Banco Ficticio Meseta;Colocaciones sobre depósitos;2025;117.3884120171674;%;117,4 %;col.3.25 / dep.3.25
+sh.col.3.25;Banco Ficticio Meseta;Peso en col del grupo de seis;2025;20.547528421896132;%;20,5 %;col.3.25 / suma de las seis
+sh.dep.3.25;Banco Ficticio Meseta;Peso en dep del grupo de seis;2025;21.387789071727116;%;21,4 %;dep.3.25 / suma de las seis
+ixc.4.25;Banco Ficticio Canal;Ingreso operativo por cliente activo;2025;672.1088435374149;USD;672;1000 * ing.4.25 / cli.4.25
+cd.4.25;Banco Ficticio Canal;Colocaciones sobre depósitos;2025;129.19665897052832;%;129,2 %;col.4.25 / dep.4.25
+sh.col.4.25;Banco Ficticio Canal;Peso en col del grupo de seis;2025;9.528471978764962;%;9,5 %;col.4.25 / suma de las seis
+sh.dep.4.25;Banco Ficticio Canal;Peso en dep del grupo de seis;2025;9.011633243784077;%;9,0 %;dep.4.25 / suma de las seis
+ixc.5.25;Banco Ficticio Boreal;Ingreso operativo por cliente activo;2025;758.2366589327146;USD;758;1000 * ing.5.25 / cli.5.25
+cd.5.25;Banco Ficticio Boreal;Colocaciones sobre depósitos;2025;125.18386290610496;%;125,2 %;col.5.25 / dep.5.25
+sh.col.5.25;Banco Ficticio Boreal;Peso en col del grupo de seis;2025;8.78048780487805;%;8,8 %;col.5.25 / suma de las seis
+sh.dep.5.25;Banco Ficticio Boreal;Peso en dep del grupo de seis;2025;8.57041447638164;%;8,6 %;dep.5.25 / suma de las seis
+lid.ing.25;Banco Austral Horizonte;Ingresos operativos sobre Litoral;2025;59.91589571068125;%;59,9 %;ing.0.25 / ing.1.25
+lid.col.25;Banco Austral Horizonte;Colocaciones totales sobre Litoral;2025;57.06340601533952;%;57,1 %;col.0.25 / col.1.25
+lid.dep.25;Banco Austral Horizonte;Depósitos totales sobre Litoral;2025;61.76704846177167;%;61,8 %;dep.0.25 / dep.1.25
+lid.cli.25;Banco Austral Horizonte;Clientes activos sobre Litoral;2025;57.27878211227402;%;57,3 %;cli.0.25 / cli.1.25
+mora.25;Banco Austral Horizonte;Saldo en mora estimado;2025;328.26255;MUSD;328;mor.0.25 * col.0.25 (supuesto: mora sobre colocaciones totales)
+cld.25;Banco Austral Horizonte;Clientes digitales estimados;2025;739.2559999999999;miles;739;dig.0.25 * cli.0.25 (supuesto: % sobre clientes activos)
+ixc.0.26;Banco Austral Horizonte;Ingreso operativo por cliente activo;2026;571.8081180811809;USD;572;1000 * ing.0.26 / cli.0.26
+cd.0.26;Banco Austral Horizonte;Colocaciones sobre depósitos;2026;118.54522483379169;%;118,5 %;col.0.26 / dep.0.26
+sh.col.0.26;Banco Austral Horizonte;Peso en col del grupo de seis;2026;18.56400407278904;%;18,6 %;col.0.26 / suma de las seis
+sh.dep.0.26;Banco Austral Horizonte;Peso en dep del grupo de seis;2026;19.325835670769834;%;19,3 %;dep.0.26 / suma de las seis
+ixc.1.26;Banco Ficticio Litoral;Ingreso operativo por cliente activo;2026;603.6746692797648;USD;604;1000 * ing.1.26 / cli.1.26
+cd.1.26;Banco Ficticio Litoral;Colocaciones sobre depósitos;2026;128.60625236304298;%;128,6 %;col.1.26 / dep.1.26
+sh.col.1.26;Banco Ficticio Litoral;Peso en col del grupo de seis;2026;31.186996028548126;%;31,2 %;col.1.26 / suma de las seis
+sh.dep.1.26;Banco Ficticio Litoral;Peso en dep del grupo de seis;2026;29.926929055080127;%;29,9 %;dep.1.26 / suma de las seis
+ixc.2.26;Banco Ficticio Pradera;Ingreso operativo por cliente activo;2026;741.6256157635468;USD;742;1000 * ing.2.26 / cli.2.26
+cd.2.26;Banco Ficticio Pradera;Colocaciones sobre depósitos;2026;120.34818215960168;%;120,3 %;col.2.26 / dep.2.26
+sh.col.2.26;Banco Ficticio Pradera;Peso en col del grupo de seis;2026;11.984205878520862;%;12,0 %;col.2.26 / suma de las seis
+sh.dep.2.26;Banco Ficticio Pradera;Peso en dep del grupo de seis;2026;12.289109630238386;%;12,3 %;dep.2.26 / suma de las seis
+ixc.3.26;Banco Ficticio Meseta;Ingreso operativo por cliente activo;2026;602.5910364145658;USD;603;1000 * ing.3.26 / cli.3.26
+cd.3.26;Banco Ficticio Meseta;Colocaciones sobre depósitos;2026;117.10637994365395;%;117,1 %;col.3.26 / dep.3.26
+sh.col.3.26;Banco Ficticio Meseta;Peso en col del grupo de seis;2026;19.80767653175955;%;19,8 %;col.3.26 / suma de las seis
+sh.dep.3.26;Banco Ficticio Meseta;Peso en dep del grupo de seis;2026;20.873903489182283;%;20,9 %;dep.3.26 / suma de las seis
+ixc.4.26;Banco Ficticio Canal;Ingreso operativo por cliente activo;2026;677.7038269550749;USD;678;1000 * ing.4.26 / cli.4.26
+cd.4.26;Banco Ficticio Canal;Colocaciones sobre depósitos;2026;130.66705876586778;%;130,7 %;col.4.26 / dep.4.26
+sh.col.4.26;Banco Ficticio Canal;Peso en col del grupo de seis;2026;9.648746073184737;%;9,6 %;col.4.26 / suma de las seis
+sh.dep.4.26;Banco Ficticio Canal;Peso en dep del grupo de seis;2026;9.112875850856662;%;9,1 %;dep.4.26 / suma de las seis
+ixc.5.26;Banco Ficticio Boreal;Ingreso operativo por cliente activo;2026;752.967032967033;USD;753;1000 * ing.5.26 / cli.5.26
+cd.5.26;Banco Ficticio Boreal;Colocaciones sobre depósitos;2026;128.31985940246045;%;128,3 %;col.5.26 / dep.5.26
+sh.col.5.26;Banco Ficticio Boreal;Peso en col del grupo de seis;2026;8.80837141519768;%;8,8 %;col.5.26 / suma de las seis
+sh.dep.5.26;Banco Ficticio Boreal;Peso en dep del grupo de seis;2026;8.4713463038727;%;8,5 %;dep.5.26 / suma de las seis
+lid.ing.26;Banco Austral Horizonte;Ingresos operativos sobre Litoral;2026;62.884506127749376;%;62,9 %;ing.0.26 / ing.1.26
+lid.col.26;Banco Austral Horizonte;Colocaciones totales sobre Litoral;2026;59.524822640166484;%;59,5 %;col.0.26 / col.1.26
+lid.dep.26;Banco Austral Horizonte;Depósitos totales sobre Litoral;2026;64.57674168706346;%;64,6 %;dep.0.26 / dep.1.26
+lid.cli.26;Banco Austral Horizonte;Clientes activos sobre Litoral;2026;66.3890249877511;%;66,4 %;cli.0.26 / cli.1.26
+mora.26;Banco Austral Horizonte;Saldo en mora estimado;2026;326.2256;MUSD;326;mor.0.26 * col.0.26 (supuesto: mora sobre colocaciones totales)
+cld.26;Banco Austral Horizonte;Clientes digitales estimados;2026;945.79;miles;946;dig.0.26 * cli.0.26 (supuesto: % sobre clientes activos)
+p.ixc.0;Banco Austral Horizonte;Ingreso por cliente;2026 vs 2025;-3.36089638268644;%;−3,4 %;ixc.0.26 / ixc.0.25 - 1
+ap.ixc.0;Banco Austral Horizonte;Ingreso por cliente;2026 vs 2025;3.36089638268644;%;3,4 %;|p.ixc.0|
+pos.ixc.0.25;Banco Austral Horizonte;Ingreso por cliente;2025;5;puesto;5.º;orden de ixc
+pos.ixc.0.26;Banco Austral Horizonte;Ingreso por cliente;2026;6;puesto;6.º;orden de ixc
+p.ixc.1;Banco Ficticio Litoral;Ingreso por cliente;2026 vs 2025;6.721964241048406;%;+6,7 %;ixc.1.26 / ixc.1.25 - 1
+ap.ixc.1;Banco Ficticio Litoral;Ingreso por cliente;2026 vs 2025;6.721964241048406;%;6,7 %;|p.ixc.1|
+pos.ixc.1.25;Banco Ficticio Litoral;Ingreso por cliente;2025;6;puesto;6.º;orden de ixc
+pos.ixc.1.26;Banco Ficticio Litoral;Ingreso por cliente;2026;4;puesto;4.º;orden de ixc
+p.ixc.2;Banco Ficticio Pradera;Ingreso por cliente;2026 vs 2025;-6.044694600651701;%;−6,0 %;ixc.2.26 / ixc.2.25 - 1
+ap.ixc.2;Banco Ficticio Pradera;Ingreso por cliente;2026 vs 2025;6.044694600651701;%;6,0 %;|p.ixc.2|
+pos.ixc.2.25;Banco Ficticio Pradera;Ingreso por cliente;2025;1;puesto;1.º;orden de ixc
+pos.ixc.2.26;Banco Ficticio Pradera;Ingreso por cliente;2026;2;puesto;2.º;orden de ixc
+p.ixc.3;Banco Ficticio Meseta;Ingreso por cliente;2026 vs 2025;-0.20876056541209165;%;−0,2 %;ixc.3.26 / ixc.3.25 - 1
+ap.ixc.3;Banco Ficticio Meseta;Ingreso por cliente;2026 vs 2025;0.20876056541209165;%;0,2 %;|p.ixc.3|
+pos.ixc.3.25;Banco Ficticio Meseta;Ingreso por cliente;2025;4;puesto;4.º;orden de ixc
+pos.ixc.3.26;Banco Ficticio Meseta;Ingreso por cliente;2026;5;puesto;5.º;orden de ixc
+p.ixc.4;Banco Ficticio Canal;Ingreso por cliente;2026 vs 2025;0.8324519862307866;%;+0,8 %;ixc.4.26 / ixc.4.25 - 1
+ap.ixc.4;Banco Ficticio Canal;Ingreso por cliente;2026 vs 2025;0.8324519862307866;%;0,8 %;|p.ixc.4|
+pos.ixc.4.25;Banco Ficticio Canal;Ingreso por cliente;2025;3;puesto;3.º;orden de ixc
+pos.ixc.4.26;Banco Ficticio Canal;Ingreso por cliente;2026;3;puesto;3.º;orden de ixc
+p.ixc.5;Banco Ficticio Boreal;Ingreso por cliente;2026 vs 2025;-0.6949843302352376;%;−0,7 %;ixc.5.26 / ixc.5.25 - 1
+ap.ixc.5;Banco Ficticio Boreal;Ingreso por cliente;2026 vs 2025;0.6949843302352376;%;0,7 %;|p.ixc.5|
+pos.ixc.5.25;Banco Ficticio Boreal;Ingreso por cliente;2025;2;puesto;2.º;orden de ixc
+pos.ixc.5.26;Banco Ficticio Boreal;Ingreso por cliente;2026;1;puesto;1.º;orden de ixc
+g.efi.25;Banco Austral Horizonte;Distancia en eficiencia con Litoral;;4.299999999999997;pp;4,3 pp;|efi.0.25 - efi.1.25|
+g.dig.25;Banco Austral Horizonte;Distancia en uso digital con Litoral;;9.500000000000007;pp;9,5 pp;|dig.0.25 - dig.1.25|
+g.cet.25;Banco Austral Horizonte;Distancia en CET1 con Litoral;;1.0999999999999996;pp;1,1 pp;|cet.0.25 - cet.1.25|
+g.ing.25;Banco Austral Horizonte;Distancia en ingresos con Litoral;;476.6;MUSD;476,6;|ing.0.25 - ing.1.25|
+g.ixc.25;Banco Austral Horizonte;Distancia en ingreso por cliente con Litoral;;26.04259193111443;USD;26;|ixc.0.25 - ixc.1.25|
+g.efi.26;Banco Austral Horizonte;Distancia en eficiencia con Litoral;;1.5;pp;1,5 pp;|efi.0.26 - efi.1.26|
+g.dig.26;Banco Austral Horizonte;Distancia en uso digital con Litoral;;2.299999999999997;pp;2,3 pp;|dig.0.26 - dig.1.26|
+g.cet.26;Banco Austral Horizonte;Distancia en CET1 con Litoral;;0.8000000000000007;pp;0,8 pp;|cet.0.26 - cet.1.26|
+g.ing.26;Banco Austral Horizonte;Distancia en ingresos con Litoral;;457.29999999999995;MUSD;457,3;|ing.0.26 - ing.1.26|
+g.ixc.26;Banco Austral Horizonte;Distancia en ingreso por cliente con Litoral;;31.86655119858392;USD;32;|ixc.0.26 - ixc.1.26|
+g.roe.26;Banco Austral Horizonte;Ventaja en ROE sobre Litoral;;0.09999999999999964;pp;0,1 pp;|roe.0.26 - roe.1.26|
+g.tpo.26;Banco Austral Horizonte;Ventaja en plazo sobre Litoral;;3.0;horas;3;|tpo.0.26 - tpo.1.26|
+share.mi;Banco Austral Horizonte;Aporte del margen al alza de ingresos;2026 vs 2025;75.96153846153847;%;76 %;d.mi.0 / d.ing.0
+mix.com.26;Banco Austral Horizonte;Comisiones sobre ingresos;2026;22.05730511099639;%;22,1 %;com.0.26 / ing.0.26
+n1;Banco Austral Horizonte;Indicadores en puesto 1;2026;2;indicadores;2;conteo de pos.*.0.26
+n2;Banco Austral Horizonte;Indicadores en puesto 2;2026;4;indicadores;4;conteo de pos.*.0.26
+n3;Banco Austral Horizonte;Indicadores en puesto 3;2026;7;indicadores;7;conteo de pos.*.0.26
+nk;Banco Austral Horizonte;Indicadores comparados;2026;13;indicadores;13;filas de benchmark-2026.txt
+ne;Grupo;Entidades comparadas;2026;6;entidades;6;columnas del cuadro

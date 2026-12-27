@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Atril Editorial Reports</title>
+<meta name="description" content="Editorial corporate reports from your own data. Instructions only: nothing to install on your machine.">
+<meta property="og:image" content="https://riuryk90.github.io/atril-editorial-reports/brand/social-preview.png">
+<link rel="icon" href="brand/favicon-32.png">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header>
+  <a class="lang" href="es.html">Español</a>
+  <p class="eyebrow">Atril · Community 1.0.0</p>
+  <h1>Atril Editorial Reports</h1>
+  <p class="lead">Editorial corporate reports from your own data. Instructions only: nothing to install on your machine.</p>
+  <p class="actions"><a class="primary" href="wizard/index.html">Open the Prompt Builder</a><a href="https://github.com/Riuryk90/atril-editorial-reports">Source on GitHub</a></p>
+  <p class="author">Designed and developed by <a href="https://github.com/Riuryk90">Wincenth Matthews Muñoz</a></p>
+</header>
+<main>
+<section class="gallery"><img src="gallery/01-portada.png" alt="Pages from a test report (fictitious data)" loading="lazy"><img src="gallery/02-resumen.png" alt="Pages from a test report (fictitious data)" loading="lazy"><img src="gallery/03-indice.png" alt="Pages from a test report (fictitious data)" loading="lazy"><img src="gallery/04-posicion.png" alt="Pages from a test report (fictitious data)" loading="lazy"><img src="gallery/05-cascada.png" alt="Pages from a test report (fictitious data)" loading="lazy"><img src="gallery/06-clientes.png" alt="Pages from a test report (fictitious data)" loading="lazy"><img src="gallery/07-experiencia.png" alt="Pages from a test report (fictitious data)" loading="lazy"><img src="gallery/08-valor.png" alt="Pages from a test report (fictitious data)" loading="lazy"><p class="caption">Pages from a test report (fictitious data)</p></section>
+<h2>Sample reports</h2><p class="actions light"><a href="downloads/benchmark.pdf">benchmark.pdf</a></p>
+<aside class="note"><strong>Community 1.0.0.</strong> Reports are calculated and written by a language model. The skill asks it to trace and recheck every figure, but <strong>this does not guarantee the report is correct</strong>: review it before use. It is not financial, legal or investment advice, and it does not audit or certify anything.</aside>
+<p>Atril is an <strong>instructions-only</strong> Agent Skill that turns <strong>your own data</strong> and a plain-language request into an editorial corporate report: landscape A4 (or US Letter) with cover, executive summary, answer index, one question and one conclusion per page, self-explanatory charts, priorities, method and back cover. It installs no programs and connects to no services. Reports are written in your language; the built-in guidance and examples are in Spanish.</p>
+<h2 id="what-you-get">What you get</h2>
+<div class="scroll"><table><thead><tr><th>File</th><th>Purpose</th></tr></thead><tbody><tr><td><code>informe.html</code></td><td>The self-contained report (no external resources)</td></tr><tr><td><code>informe.pdf</code></td><td>When your assistant can run a browser; otherwise print it from the HTML</td></tr><tr><td><code>revision.md</code></td><td>Review sheet with a <strong>Decision</strong> column for a person to fill in</td></tr><tr><td><code>cifras.csv</code></td><td>Where every figure comes from: source or formula</td></tr></tbody></table></div>
+<h2 id="what-it-looks-like">What it looks like</h2>
+<p><a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/GALLERY.md">See the gallery</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/downloads/benchmark.pdf">Sample PDF</a> (fictitious data, in Spanish)</p>
+<h2 id="report-structure">Report structure</h2>
+<ol><li>Cover: logo (if you provide one), period and title.</li><li>Executive summary.</li><li>Answer index: each question with its short conclusion and page.</li><li>One question per page: a headline that concludes, evidence (chart or table), reading and implication.</li><li>Priorities.</li><li>Method and limits, with the AI-use statement.</li><li>Back cover.</li></ol>
+<h2 id="quick-install">Quick install</h2>
+<p><strong>Claude (claude.ai or desktop):</strong> turn on code execution; in <strong>Customize &gt; Plugins &gt; Add marketplace</strong> paste <code>https://github.com/Riuryk90/atril-editorial-reports</code> and install <strong>Atril Editorial Reports</strong>.</p>
+<p><strong>Claude Code:</strong></p>
+<pre><code>claude plugin marketplace add Riuryk90/atril-editorial-reports
+claude plugin install atril-editorial-reports@riuryk90-atril</code></pre>
+<p><strong>Codex / ChatGPT and other options:</strong> see the <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/INSTALL.md">installation guide</a>.</p>
+<h2 id="quick-start">Quick start</h2>
+<p>Attach your data and ask, for example:</p>
+<pre><code>Use Atril. From these two periods, prepare a commercial benchmark of my bank against its
+competitors for management: A4 landscape, ten content pages, with charts. Write it in English.</code></pre>
+<p>The <a href="wizard/index.html">Prompt Builder</a> assembles a request for you; it runs in your browser and sends nothing.</p>
+<h2 id="what-it-is-for">What it is for</h2>
+<p>Competitive benchmarks, period comparisons, financial statements, indicator series, management, operations, sustainability or board reports. It is <strong>not</strong> for writing without data, or for approving, auditing or certifying.</p>
+<p>Fictitious sample data lives in <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/plugin/atril-editorial-reports/skills/atril-editorial-reports/ejemplos"><code>ejemplos/</code></a>.</p>
+<h2 id="privacy-and-limits">Privacy and limits</h2>
+<p>Your files are processed by the AI assistant you use, under its terms. The skill sends nothing on its own. See <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/PRIVACY.md">privacy</a> and <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/LIMITATIONS.md">known limitations</a>.</p>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<div class="scroll"><table><thead><tr><th>Problem</th><th>Fix</th></tr></thead><tbody><tr><td>No PDF</td><td>Turn on code execution, or open <code>informe.html</code> in Chrome or Edge and print: landscape, no margins, background graphics on</td></tr><tr><td>A page is cut off or half empty</td><td>"Check page N and adjust the text or layout"</td></tr><tr><td>The skill does not start</td><td>Name it: "use the Atril skill"</td></tr><tr><td>I want photographs</td><td>Attach your own, with the right to use them; otherwise pages use abstract compositions</td></tr></tbody></table></div>
+<h2 id="documentation">Documentation</h2>
+<p><a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/INSTALL.md">Installation</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/CAPABILITIES.md">Capabilities</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/PROMPT-LIBRARY.md">Prompts</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/GALLERY.md">Gallery</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/PUBLISHING.md">Publishing</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/COMPATIBILITY.md">Compatibility</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/docs/LIMITATIONS.md">Limitations</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/CHANGELOG.md">Changelog</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/ROADMAP.md">Roadmap</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/CONTRIBUTING.md">Contributing</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/SECURITY.md">Security</a> · <a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/THIRD_PARTY_NOTICES.md">Third-party notices</a></p>
+<h2 id="license-and-author">License and author</h2>
+<p><a href="https://github.com/Riuryk90/atril-editorial-reports/blob/main/LICENSE">MIT</a> © 2026 <strong>Wincenth Matthews Muñoz</strong> (<a href="https://github.com/Riuryk90">Riuryk90</a>). The license grants no rights over third-party marks or material you add to your reports.</p>
+</main>
+<footer><p>MIT · © 2026 Wincenth Matthews Muñoz</p></footer>
+</body>
+</html>

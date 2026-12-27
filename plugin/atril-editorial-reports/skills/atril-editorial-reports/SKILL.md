@@ -43,9 +43,20 @@ En `ejemplos/` hay datos ficticios para probar (no copies sus cifras ni sus text
 9. **Entrega** el HTML, el PDF si el entorno puede generarlo, y `revision.md` (cada texto, si es calculado o interpretado y en qué cifras se apoya) junto con el registro de cifras.
 10. **Cierra con un resumen breve:** la tesis, hasta tres prioridades, qué no se pudo comprobar y qué falta para aprobar.
 
+## Condiciones de entrega
+
+El informe está terminado cuando todas se cumplen. Cuéntalas en el HTML generado antes de entregar; se comprueban aunque no haya navegador.
+
+- **Gráficos:** cada página de pregunta tiene al menos un gráfico SVG dibujado desde los datos. Excepción: la página de posición en muchos indicadores, que es una tabla. Una tabla acompaña al gráfico; no lo sustituye.
+- **Portada y contraportada:** llevan fotografía de la persona o una composición SVG dentro de `.art` (hay un ejemplo en la plantilla). Nunca un fondo vacío.
+- **Variedad:** el informe usa al menos tres layouts distintos y no repite el mismo en más de dos páginas seguidas.
+- **Páginas llenas:** la exhibición crece hasta ocupar el alto disponible.
+- **Todo cabe:** ninguna tarjeta, tabla o gráfico sale de la hoja.
+- **Prueba de la página:** quien lea solo esa página entiende la conclusión, el gráfico y qué hacer.
+
 ## Según lo que permita el entorno
 
-- **Con ejecución de código:** calcula y genera los archivos. Si hay un navegador sin interfaz (Chromium o similar) ya instalado, úsalo para generar el PDF y capturar cada página. Si hay otra herramienta de HTML a PDF, úsala y revisa el resultado con más cuidado.
+- **Con ejecución de código:** calcula y genera los archivos. Si el navegador no arranca, cumple igual las condiciones de entrega contando en el HTML, y di que las páginas no se miraron renderizadas. Si hay un navegador sin interfaz (Chromium o similar) ya instalado, úsalo para generar el PDF y capturar cada página. Si hay otra herramienta de HTML a PDF, úsala y revisa el resultado con más cuidado.
 - **Sin navegador ni conversor:** entrega el HTML y explica cómo obtener el PDF: abrirlo en Chrome o Edge, Imprimir, Guardar como PDF, orientación horizontal, márgenes «Ninguno» y «Gráficos de fondo» activado. Di que las páginas no se revisaron renderizadas.
 - **Sin ejecución de código:** no finjas haber calculado. Explica que el informe necesita ejecución de código y ofrece solo el análisis y la estructura, marcando las cifras como no verificadas.
 
