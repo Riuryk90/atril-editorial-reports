@@ -12,12 +12,12 @@ Ejecuta estos controles con programas que escribas tú y mirando las páginas. N
 
 ## Páginas
 
-Si hay navegador sin interfaz: genera el PDF, captura cada página y **mírala**. Además mide en el navegador y corrige si:
+Si hay navegador sin interfaz: imprime el PDF desde el HTML, sin el encabezado y pie del navegador y con los gráficos de fondo; captura cada página y **mírala**. Además mide en el navegador (con un guion temporal en una copia del HTML, que no se entrega) y corrige si:
 
 - algún elemento sobresale de su página o de su tarjeta, o un texto queda cortado;
 - dos textos se pisan, dentro o fuera de un gráfico;
 - un texto queda por debajo de 7 pt;
-- queda una franja vacía mayor que una quinta parte de la página;
+- (la portada y la contraportada quedan exentas) queda una franja vacía mayor que una quinta parte de la página, también dentro de una caja: una tarjeta o un gráfico con más de un tercio en blanco cuenta como hueco;
 - el PDF no tiene exactamente el número de páginas del HTML.
 
 Corrige en tu programa, nunca a mano en el HTML, y vuelve a revisar. Tras tres rondas, entrega diciendo lo que queda.

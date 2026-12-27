@@ -28,7 +28,7 @@ Cada cifra que pueda aparecer en el informe tiene una fila: identificador, entid
 | Estados financieros | composición del activo, pasivo y resultado, variaciones, y razones estándar solo si todos sus componentes están: declara fórmula y si usa saldo de cierre o promedio |
 | Tres o más períodos | evolución, cambio acumulado y promedio por período, volatilidad, cambios inusuales |
 | Dos o más años con datos intraanuales | estacionalidad |
-| Seis o más períodos y lo piden | proyección como escenario, con método, supuestos y rango; nunca como certeza |
+| Seis o más períodos y lo piden | proyección como escenario, con método, supuestos y rango; nunca como certeza. Método simple y declarado: tendencia lineal, multiplicada por el índice estacional si hay dos años o más; rango = ± dos desviaciones estándar de los residuos del ajuste |
 
 Con dos períodos no hay tendencia. Con menos datos de los que exige un método, no lo apliques y explica por qué.
 

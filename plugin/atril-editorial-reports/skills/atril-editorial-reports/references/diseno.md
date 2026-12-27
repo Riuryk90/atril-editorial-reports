@@ -28,7 +28,8 @@ Titulares en serifa, texto en sin serifa, rótulos y cifras grandes en monoespac
 
 - Usa las fotos que aporte la persona, incrustadas en el HTML. Pregunta si tiene derecho a usarlas.
 - La foto es argumento: relaciónala con la conclusión (disciplina: ensayo de danza; riesgo y cobertura: esgrima; futuro: un camino hacia el horizonte; coordinación: remo o cordada; solidez: montañas o estructuras). Evita oficinas, trajes, apretones de manos y monedas. Nunca menores.
-- **Si no hay fotos**, dibuja una composición conceptual abstracta en SVG (horizonte, trayectorias, capas, anillos) con la paleta. Úsala en portada, contraportada y en las páginas `foto`. No busques ni descargues imágenes.
+- **Si no hay fotos**, dibuja composiciones conceptuales abstractas en SVG (horizonte, trayectorias, capas, anillos, cumbres) con la paleta, cada una distinta y relacionada con la conclusión de su página. No busques ni descargues imágenes.
+- **Densidad:** además de portada y contraportada, al menos una de cada tres páginas de contenido lleva imagen: un layout `foto` (columna) o una franja `.band` sobre el gráfico, con `<div class="photo band">`. Si pidieron un informe sobrio o sin imágenes, omítelas.
 
 ## Espacio
 

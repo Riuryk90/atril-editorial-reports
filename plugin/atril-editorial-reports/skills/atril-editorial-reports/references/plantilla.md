@@ -48,6 +48,7 @@ body{font-family:var(--sans);color:var(--text);font-size:9.5pt;line-height:1.45;
 .dark .source{color:#99a0d0}
 .chart{flex:1;min-height:0;width:100%;display:block}
 .chart text{font-family:var(--sans)}
+.dark .chart text:not([fill]){fill:#dde0f6}
 
 .panel{background:var(--navy);color:#dde0f6;border-radius:2mm;padding:5.5mm;display:flex;flex-direction:column;gap:3.5mm}
 .panel h3{font-size:10.5pt;color:var(--teal-light)}
@@ -65,7 +66,7 @@ body{font-family:var(--sans);color:var(--text);font-size:9.5pt;line-height:1.45;
 .stat .l{font-size:8pt;color:var(--muted);line-height:1.35;margin-top:1mm}
 .dark .stat .l{color:#b9bee8}
 .hero{align-items:center;justify-content:center;text-align:center;gap:3mm}
-.hero .n{font-family:var(--mono);font-size:40pt;font-weight:700;color:var(--teal);line-height:1.05;white-space:nowrap}
+.hero .n{font-family:var(--mono);font-size:30pt;font-weight:700;color:var(--teal);line-height:1.05;white-space:nowrap}
 .dark .hero .n{color:var(--teal-light)}
 
 table.data{width:100%;border-collapse:collapse;font-size:8.5pt;line-height:1.3}
@@ -75,10 +76,12 @@ table.data th:first-child,table.data td:first-child{text-align:left}
 table.data tr.focus td{background:var(--violet-soft);color:var(--ink);font-weight:700}
 .dark table.data td,.dark table.data th{border-color:var(--navy-line)}
 .dark table.data tr:nth-child(odd) td{background:var(--navy-card)}
+.dark table.data tr.focus td{background:var(--violet);color:#fff}
+table.data.roomy{font-size:9.5pt}table.data.roomy td{padding:3.2mm 2mm}
 .up{color:var(--green);font-weight:700}.down{color:var(--red);font-weight:700}
 
-.cards{display:flex;gap:4mm;align-items:stretch}
-.cards>.card{flex:1;gap:3mm}
+.cards{display:flex;gap:4mm;align-items:stretch;flex:none}
+.cards>.card{flex:1;gap:3mm;font-size:10.5pt}
 .num{width:8.5mm;height:8.5mm;border-radius:1.8mm;background:var(--violet);color:#fff;font-family:var(--mono);font-weight:700;font-size:10pt;display:flex;align-items:center;justify-content:center;flex:none}
 .basis{margin-top:auto;border-top:1px solid var(--line);padding-top:2.5mm;font-size:8pt;color:var(--muted)}
 .dark .basis{border-color:var(--navy-line);color:#aab0e0}
@@ -94,20 +97,21 @@ table.data tr.focus td{background:var(--violet-soft);color:var(--ink);font-weigh
 .photo img,.photo svg{width:100%;height:100%;object-fit:cover;display:block}
 
 .foot{position:absolute;left:16mm;right:16mm;bottom:6mm;display:flex;justify-content:space-between;
-  font-family:var(--mono);font-size:6.5pt;letter-spacing:.28em;text-transform:uppercase;color:#8a8fb4}
+  font-family:var(--mono);font-size:7pt;letter-spacing:.26em;text-transform:uppercase;color:#8a8fb4}
 
 .cover{justify-content:center;padding-left:22mm}
 .cover .bars{position:absolute;top:0;right:0;display:flex}
 .cover .bars i{display:block;height:5mm;width:30mm;background:var(--violet)}
 .cover .bars i+i{width:20mm;background:var(--teal)}
 .cover .brand{font-family:var(--mono);font-size:15pt;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:#fff}
-.cover h1{font-family:var(--serif);font-size:34pt;line-height:1.12;color:#fff;max-width:165mm;margin-top:9mm;position:relative;z-index:1}
-.cover .lead{font-family:var(--serif);font-style:italic;font-size:14pt;color:var(--teal-light);margin-top:5mm;max-width:160mm;position:relative;z-index:1}
+.cover h1{font-family:var(--serif);font-size:34pt;line-height:1.12;color:#fff;max-width:150mm;margin-top:9mm;position:relative;z-index:1}
+.cover .lead{font-family:var(--serif);font-style:italic;font-size:14pt;color:var(--teal-light);margin-top:5mm;max-width:150mm;position:relative;z-index:1}
 .cover .meta{display:flex;gap:12mm;margin-top:16mm;position:relative;z-index:1}
 .cover .meta div{font-size:9pt;color:#fff}
-.cover .meta span{display:block;font-family:var(--mono);font-size:6.5pt;letter-spacing:.2em;text-transform:uppercase;color:#99a0d0}
+.cover .meta span{display:block;font-family:var(--mono);font-size:7pt;letter-spacing:.2em;text-transform:uppercase;color:#99a0d0}
 .art{position:absolute;right:0;top:0;bottom:0;width:115mm}
 .art svg,.art img{width:100%;height:100%;object-fit:cover;display:block}
+.band{height:38mm;flex:none}
 ```
 
 ## Estructuras de página
@@ -135,8 +139,11 @@ Los textos entre corchetes se reemplazan. Cada página de contenido termina con 
   <h2 class="title">[tesis]</h2>
   <div class="body stack">
     <div class="stats"><div class="stat"><p class="n">[cifra]</p><p class="l">[entidad, indicador, período, frente a qué]</p></div> [3 o 4]</div>
-    <div class="cards fill">
-      <div class="card"><div class="num">1</div><h3>[prioridad]</h3><p>[por qué, con su cifra] ◇</p></div> [2 o 3]
+    <div class="body" style="margin-top:0">
+      <div class="col w3"><div class="card fill">[el gráfico que sostiene la tesis]</div></div>
+      <div class="col w2"><div class="panel fill">
+        <h3>Prioridades ◇</h3><p><b>1. [acción]</b><br>[por qué, con su cifra]</p><hr><p><b>2. [acción]</b><br>[…]</p><hr><p><b>3. [acción]</b><br>[…]</p>
+      </div></div>
     </div>
   </div>
   <div class="foot"><span>[organización]</span><span>[NN]</span></div>
@@ -148,6 +155,19 @@ Los textos entre corchetes se reemplazan. Cada página de contenido termina con 
   <h2 class="title">[cuántas preguntas y qué responden]</h2>
   <div class="body">
     <ul class="toc"><li><div class="num">1</div><div><p class="q">[pregunta]</p><p class="a">[respuesta en una frase]</p></div><span class="p">[NN]</span></li></ul>
+  </div>
+  <div class="foot"><span>[organización]</span><span>[NN]</span></div>
+</section>
+
+<!-- resumen con índice: para informes de seis páginas de contenido o menos, en lugar de las dos páginas anteriores -->
+<section class="page dark">
+  <p class="eyebrow">Resumen ejecutivo e índice</p><h2 class="title">[tesis]</h2>
+  <div class="body stack">
+    <div class="stats">[3 o 4 cifras]</div>
+    <div class="body" style="margin-top:0">
+      <div class="col w3"><ul class="toc">[una fila por pregunta: número, pregunta, respuesta, página]</ul></div>
+      <div class="col w2"><div class="panel fill">[prioridades: título en una línea y una línea de por qué cada una]</div></div>
+    </div>
   </div>
   <div class="foot"><span>[organización]</span><span>[NN]</span></div>
 </section>
@@ -199,10 +219,11 @@ Los textos entre corchetes se reemplazan. Cada página de contenido termina con 
 <section class="page paper">
   <p class="eyebrow">Prioridades</p><h2 class="title">[titular]</h2>
   <div class="body stack">
-    <div class="cards fill">
+    <div class="cards">
       <div class="card"><div class="num">1</div><h3>[acción concreta]</h3><p>[qué hacer primero] ◇</p>
         <p class="basis">Se apoya en: [cifras identificadas]</p></div> [3 o 4]
     </div>
+    <div class="card fill">[tabla de seguimiento: prioridad · indicador · valor de hoy · qué revisar · cuándo; class="data roomy"]</div>
     <div class="so-what">Antes de decidir: [qué confirmar]</div>
   </div>
   <div class="foot"><span>[organización]</span><span>[NN]</span></div>
@@ -218,6 +239,36 @@ Los textos entre corchetes se reemplazan. Cada página de contenido termina con 
   <div class="foot"><span>[organización]</span><span>[NN]</span></div>
 </section>
 
-<!-- método y límites: usa dos columnas de tarjetas -->
-<!-- contraportada: page dark cover con arte, organización, una frase y la fecha de los datos -->
+<!-- tabla: posición en muchos indicadores -->
+<section class="page paper">
+  <p class="eyebrow">[tema]</p><h2 class="title">[titular]</h2><p class="sub">[pregunta]</p>
+  <div class="body stack">
+    <table class="data">[indicador · unidad · período anterior · actual · puesto · cambio · líder]</table>
+    <div class="so-what">[qué implica] ◇</div>
+    <p class="source">Fuente: [archivos]. [cómo leer el puesto]</p>
+  </div>
+  <div class="foot"><span>[organización]</span><span>[NN]</span></div>
+</section>
+
+<!-- método y límites -->
+<section class="page paper">
+  <p class="eyebrow">Método y límites</p><h2 class="title">Qué se calculó y qué no se puede afirmar</h2>
+  <div class="body stack">
+    <div class="cards">
+      <div class="card"><h3>Fuentes y fórmulas</h3><p>[archivos, períodos, fórmulas]</p></div>
+      <div class="card"><h3>Límites y uso de IA</h3><p>[límites; ◇ marca interpretación; elaborado con asistencia de IA, requiere revisión humana, no es asesoría ni auditoría]</p></div>
+    </div>
+    <div class="card fill"><table class="data roomy">[cifra principal · valor · origen o fórmula]</table></div>
+  </div>
+  <div class="foot"><span>[organización]</span><span>[NN]</span></div>
+</section>
+
+<!-- contraportada -->
+<section class="page dark cover">
+  <div class="art">[la misma composición o fotografía de la portada]</div>
+  <div class="bars"><i></i><i></i></div>
+  <div class="brand">[organización]</div>
+  <h1>[una frase que cierra]</h1>
+  <p class="lead">Datos hasta [período]. Borrador para revisión.</p>
+</section>
 ```

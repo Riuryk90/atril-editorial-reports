@@ -28,7 +28,7 @@ Produces un informe corporativo que una gerencia puede leer en cinco minutos y d
 | `references/graficos.md` | al dibujar cada gráfico |
 | `references/control.md` | antes de entregar |
 
-En `ejemplos/` hay datos ficticios para probar y en `referencias-visuales/` imágenes de páginas terminadas: míralas si puedes ver imágenes, para calibrar el acabado. No copies sus cifras ni sus textos.
+En `ejemplos/` hay datos ficticios para probar (no copies sus cifras ni sus textos en otros informes).
 
 ## Flujo
 
