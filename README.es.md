@@ -33,7 +33,7 @@ Atril es una Skill **hecha solo de instrucciones** que convierte **sus propios d
 <tr><td width="33%"><img src="docs/gallery/01-portada.png" alt="Portada"></td><td width="33%"><img src="docs/gallery/02-resumen.png" alt="Resumen"></td><td width="33%"><img src="docs/gallery/05-cascada.png" alt="Cascada"></td></tr>
 </table>
 
-[Ver la galería](docs/GALLERY.es.md) · [PDF de ejemplo](docs/downloads/benchmark.pdf) (datos ficticios)
+[Ver la galería](docs/GALLERY.es.md) · [Benchmark (PDF, Claude)](docs/downloads/benchmark.pdf) · [Estados financieros (PDF, Codex)](docs/downloads/estados-financieros.pdf) · datos ficticios
 
 ## Estructura del informe
 

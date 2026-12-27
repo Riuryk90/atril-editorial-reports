@@ -19,7 +19,8 @@ Dibuja cada gráfico como SVG incrustado, generado por tu programa desde el regi
 
 - El `viewBox` usa las medidas del hueco en píxeles CSS (milímetros por 3,78): así un texto de 11 se imprime a unos 8 pt. En A4 con titular de una línea, el hueco del gráfico mide: exhibición (`w3`) 700 × 480; exhibición con franja de implicación debajo 700 × 420; cada gráfico de un `duo` 450 × 410; columna `w1` 190 × 480; gráfico con una tabla debajo, 450 × 215. Resta 40 de alto si el titular ocupa dos líneas.
 - El dibujo ocupa todo el alto y el ancho del `viewBox`: reparte las filas o sube el eje hasta los bordes. Con pocas categorías, barras más gruesas y separadas, no un gráfico pequeño centrado.
-- Texto entre 10 y 13. Valores al final de cada marca, sin rejilla innecesaria.
+- Texto entre 12 y 14 en unidades del `viewBox`. Valores al final de cada marca, sin rejilla innecesaria.
+- Las marcas y sus rótulos ocupan al menos cuatro quintos del ancho y del alto del `viewBox`; si quedan pequeños en el centro, redibuja con marcas más grandes.
 - Barras siempre desde cero. Puntos y líneas pueden acotar la escala si se dice en la nota. En una cascada cuyos aportes quedarían como rayas, corta el eje de los totales, dibuja la marca de corte y dilo en la nota.
 - La línea de mediana o de referencia se dibuja antes que las barras. Si cruza los valores, alinéalos en una columna a la derecha del área de barras.
 - Reserva ancho para la etiqueta más larga y para el valor: comprueba que nada se corte ni se pise (un valor negativo no debe chocar con las etiquetas).

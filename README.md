@@ -33,7 +33,7 @@ Atril is an **instructions-only** Agent Skill that turns **your own data** and a
 <tr><td width="33%"><img src="docs/gallery/01-portada.png" alt="Cover"></td><td width="33%"><img src="docs/gallery/02-resumen.png" alt="Summary"></td><td width="33%"><img src="docs/gallery/05-cascada.png" alt="Waterfall"></td></tr>
 </table>
 
-[See the gallery](docs/GALLERY.md) · [Sample PDF](docs/downloads/benchmark.pdf) (fictitious data, in Spanish)
+[See the gallery](docs/GALLERY.md) · [Benchmark (PDF, Claude)](docs/downloads/benchmark.pdf) · [Financial statements (PDF, Codex)](docs/downloads/estados-financieros.pdf) · fictitious data, in Spanish
 
 ## Report structure
 

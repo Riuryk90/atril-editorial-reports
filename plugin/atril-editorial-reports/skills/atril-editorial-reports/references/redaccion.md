@@ -23,6 +23,8 @@
 
 ◇ se escribe al final de la frase o del rótulo, nunca al comienzo de un titular.
 
+La lectura de cada página es propia de esa página. Una advertencia que vale para todo el informe (no hay causas, dos cierres no hacen tendencia) se escribe una sola vez, en método.
+
 ## Cada cifra se entiende sola
 
 - Siempre con entidad, indicador, período, unidad y, si compara, frente a qué.

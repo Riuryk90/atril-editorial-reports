@@ -30,7 +30,7 @@ Estos pasos los hace **la persona titular de la cuenta**: incluyen aceptar condi
 ## OpenAI (ChatGPT y Codex)
 
 1. En <https://platform.openai.com/plugins> complete la **verificación de identidad** de desarrollador.
-2. Cree el envío tipo **Skills only** y suba el ZIP de `plugin/atril-editorial-reports`.
+2. Cree el envío tipo **Skills only** y suba [el ZIP del plugin](downloads/atril-editorial-reports.zip).
 3. Ficha: nombre `Atril Editorial Reports`; descripción corta `Informes editoriales con datos`; logo `.claude-plugin/icon.png`; los tres ejemplos de arriba (máximo 128 caracteres cada uno).
 4. Enlaces de privacidad y soporte como arriba.
 

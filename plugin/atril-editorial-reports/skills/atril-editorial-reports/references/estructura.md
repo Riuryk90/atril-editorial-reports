@@ -25,6 +25,21 @@ Ordena como se lo contarías a un directorio: **dónde estamos → qué lo mueve
 | Series de varios períodos | ¿Hacia dónde va cada indicador? ¿Qué se salió de lo normal? ¿Hay estacionalidad? ¿Qué pasa si sigue igual, con qué supuestos? |
 | Gestión o resultados | ¿Cumplimos lo que medimos? ¿Qué mejora y qué empeora? ¿Dónde intervenir primero? |
 
+## Guion de páginas
+
+Asigna el layout y el gráfico de cada página **antes** de programar. Para estados financieros de dos años, seis páginas:
+
+| Página | Pregunta | Layout | Gráfico |
+|---|---|---|---|
+| 1 | ¿Qué cambió en el resultado? | `exhibicion` | cascada de la ganancia anterior a la actual |
+| 2 | ¿Qué le pasa al margen? | `duo` | márgenes bruto, operacional y neto; y gastos sobre ingresos |
+| 3 | ¿Dónde quedó el dinero? | `cifra` sobre página oscura | cambio del efectivo, con tabla de capital de trabajo y su gráfico |
+| 4 | ¿Cómo se compone el balance? | `duo` | barras apiladas al 100 %: activos, y pasivos con patrimonio |
+| 5 | ¿Cómo vence la deuda? | `grafico y tabla` | deuda corriente y no corriente; cobertura |
+| 6 | ¿Qué muestran las razones? | `tabla` | liquidez, endeudamiento, rentabilidad, con fórmula |
+
+Para otros casos, arma el mismo cuadro con tus preguntas: cada fila con un layout distinto del anterior.
+
 ## Arquetipos de página
 
 Las estructuras HTML están en `plantilla.md`. Alterna de verdad: nunca tres páginas seguidas con la misma forma.

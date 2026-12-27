@@ -30,7 +30,7 @@ These steps are done by **the account owner**: they include accepting legal term
 ## OpenAI (ChatGPT and Codex)
 
 1. At <https://platform.openai.com/plugins> complete developer **identity verification**.
-2. Create a **Skills only** submission and upload the ZIP of `plugin/atril-editorial-reports`.
+2. Create a **Skills only** submission and upload [the plugin ZIP](downloads/atril-editorial-reports.zip).
 3. Listing: name `Atril Editorial Reports`; short description `Editorial reports from data`; logo `.claude-plugin/icon.png`; the three prompts above (128 characters each at most).
 4. Privacy and support links as above.
 

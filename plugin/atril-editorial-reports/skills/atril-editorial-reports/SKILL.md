@@ -49,8 +49,8 @@ El informe está terminado cuando todas se cumplen. Cuéntalas en el HTML genera
 
 - **Gráficos:** cada página de pregunta tiene al menos un gráfico SVG dibujado desde los datos. Excepción: la página de posición en muchos indicadores, que es una tabla. Una tabla acompaña al gráfico; no lo sustituye.
 - **Portada y contraportada:** llevan fotografía de la persona o una composición SVG dentro de `.art` (hay un ejemplo en la plantilla). Nunca un fondo vacío.
-- **Variedad:** el informe usa al menos tres layouts distintos y no repite el mismo en más de dos páginas seguidas.
-- **Páginas llenas:** la exhibición crece hasta ocupar el alto disponible.
+- **Variedad:** el informe usa al menos tres layouts distintos y no repite el mismo en más de dos páginas seguidas (arma el guion de páginas de `references/estructura.md` antes de programar).
+- **Páginas llenas:** la exhibición crece hasta ocupar el alto disponible. En prioridades y en método, debajo de las tarjetas va la tabla que indica la plantilla.
 - **Todo cabe:** ninguna tarjeta, tabla o gráfico sale de la hoja.
 - **Prueba de la página:** quien lea solo esa página entiende la conclusión, el gráfico y qué hacer.
 
