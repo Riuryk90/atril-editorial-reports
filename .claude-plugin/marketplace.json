@@ -1,0 +1,14 @@
+{
+  "name": "riuryk90-atril",
+  "description": "Skills by Wincenth Matthews Muñoz",
+  "owner": {
+    "name": "Wincenth Matthews Muñoz"
+  },
+  "plugins": [
+    {
+      "name": "atril-editorial-reports",
+      "source": "./plugin/atril-editorial-reports",
+      "description": "Editorial corporate reports from your own figures. Instructions only, no code."
+    }
+  ]
+}

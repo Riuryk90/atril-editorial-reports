@@ -1,0 +1,11 @@
+# Local working notes and generated reports are never published
+HANDOFF.md
+PROJECT_STATUS.md
+TASKS.md
+local/
+salida/
+.claude/
+*.zip
+!docs/downloads/*.zip
+Thumbs.db
+.DS_Store

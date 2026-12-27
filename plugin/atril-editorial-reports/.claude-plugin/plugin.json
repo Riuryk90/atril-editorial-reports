@@ -1,0 +1,17 @@
+{
+  "name": "atril-editorial-reports",
+  "displayName": "Atril Editorial Reports",
+  "version": "1.0.0",
+  "description": "Instructions-only skill that turns your own figures into an editorial corporate report (landscape A4, HTML and PDF when your assistant can render it): executive summary, one question per page, charts, and a checklist for human review. Reports are written in your language; Spanish by default.",
+  "author": {
+    "name": "Wincenth Matthews Muñoz",
+    "url": "https://github.com/Riuryk90"
+  },
+  "homepage": "https://riuryk90.github.io/atril-editorial-reports/",
+  "repository": "https://github.com/Riuryk90/atril-editorial-reports",
+  "documentationUrl": "https://riuryk90.github.io/atril-editorial-reports/",
+  "supportUrl": "https://github.com/Riuryk90/atril-editorial-reports/issues",
+  "privacyPolicyUrl": "https://github.com/Riuryk90/atril-editorial-reports/blob/main/PRIVACY.md",
+  "license": "MIT",
+  "keywords": ["report", "editorial", "benchmark", "financial-statements", "charts", "pdf", "spanish"]
+}
