@@ -6,6 +6,16 @@ This plugin is **instructions only**: Markdown guidance, a CSS and page template
 
 *En español:* convierte sus cifras en un informe corporativo editorial. Entregue una tabla y diga para quién es; recibirá el informe, una hoja de revisión y el registro de cada cifra usada.
 
+## Install
+
+In Claude Code:
+
+```
+/plugin install atril-editorial-reports --marketplace Riuryk90/atril-editorial-reports
+```
+
+In claude.ai or Claude Desktop, add `https://github.com/Riuryk90/atril-editorial-reports` as a plugin marketplace and install it from there.
+
 ## How to use
 
 Attach or paste your data and ask in plain language. Three examples:

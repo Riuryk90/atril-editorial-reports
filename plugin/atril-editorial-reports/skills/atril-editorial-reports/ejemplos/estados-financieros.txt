@@ -1,0 +1,37 @@
+Comercial Araucaria SpA (empresa ficticia) - Estados financieros resumidos
+Cifras en millones de pesos (MM$). Cierre al 31 de diciembre.
+
+ESTADO DE SITUACION FINANCIERA | 2025 | 2026
+Efectivo y equivalentes | 1240 | 860
+Cuentas por cobrar | 2180 | 2910
+Inventarios | 3050 | 3720
+Activos corrientes totales | 6470 | 7490
+Propiedad, planta y equipo | 5320 | 5880
+Otros activos no corrientes | 610 | 580
+Activos no corrientes totales | 5930 | 6460
+TOTAL ACTIVOS | 12400 | 13950
+Deuda financiera corriente | 1450 | 2230
+Proveedores | 2260 | 2540
+Otros pasivos corrientes | 690 | 720
+Pasivos corrientes totales | 4400 | 5490
+Deuda financiera no corriente | 2900 | 2750
+Otros pasivos no corrientes | 300 | 310
+Pasivos no corrientes totales | 3200 | 3060
+TOTAL PASIVOS | 7600 | 8550
+Capital | 3000 | 3000
+Resultados acumulados | 1800 | 2400
+TOTAL PATRIMONIO | 4800 | 5400
+TOTAL PASIVOS Y PATRIMONIO | 12400 | 13950
+
+ESTADO DE RESULTADOS | 2025 | 2026
+Ingresos de actividades ordinarias | 18600 | 20150
+Costo de ventas | -12090 | -13500
+Ganancia bruta | 6510 | 6650
+Gastos de administracion y ventas | -4520 | -4790
+Depreciacion | -620 | -690
+Resultado operacional | 1370 | 1170
+Gastos financieros | -310 | -348
+Resultado antes de impuestos | 1060 | 822
+Impuesto a las ganancias | -286 | -222
+Ganancia del ejercicio | 774 | 600
+Dividendos pagados en el ano | 120 | 0
